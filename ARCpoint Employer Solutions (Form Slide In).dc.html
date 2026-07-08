@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700;800&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0&display=block" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;}
+  body{margin:0;}
+  .ms{font-family:'Material Symbols Rounded';font-weight:normal;font-style:normal;line-height:1;letter-spacing:normal;text-transform:none;display:inline-block;white-space:nowrap;direction:ltr;-webkit-font-smoothing:antialiased;}
+  @media(max-width:900px){
+    .stack{flex-direction:column !important;}
+    .grid4,.grid3,.grid2,.check2{grid-template-columns:1fr !important;}
+    .nav-main{display:none !important;}
+    .hide-sm{display:none !important;}
+    .pad-sm{padding-left:20px !important;padding-right:20px !important;}
+  }
+</style>
+</helmet>
+<div data-screen-label="B2B Employer Solutions" style="font-family:'Century Gothic','Jost',sans-serif;color:#41505F;background:#fff;overflow-x:hidden;">
+
+  <!-- utility bar -->
+  <div style="background:#001834;">
+    <div style="max-width:1200px;margin:0 auto;padding:9px 24px;display:flex;justify-content:flex-end;gap:24px;align-items:center;">
+      <a href="#" style="color:#8da6c0;font-size:13px;text-decoration:none;font-weight:600;letter-spacing:.02em;">Franchise Opportunities</a>
+      <a href="#" style="color:#8da6c0;font-size:13px;text-decoration:none;font-weight:600;letter-spacing:.02em;">Client Portal</a>
+    </div>
+  </div>
+
+  <!-- header -->
+  <header style="background:#fff;border-bottom:1px solid #e7eaee;position:relative;z-index:5;">
+    <div class="pad-sm" style="max-width:1200px;margin:0 auto;padding:16px 24px;display:flex;align-items:center;gap:28px;">
+      <a href="ARCpoint%20Home.dc.html" style="text-decoration:none;display:flex;align-items:center;flex-shrink:0;">
+        <img src="assets/arcpoint-logo.png" alt="ARCpoint Labs — 20 Years in Franchising" style="height:44px;width:auto;display:block;">
+      </a>
+      <nav class="nav-main" style="display:flex;gap:22px;flex:1;justify-content:center;flex-wrap:nowrap;white-space:nowrap;">
+        <a href="ARCpoint%20Home.dc.html" style="color:#00254A;font-weight:600;font-size:15px;text-decoration:none;">Health &amp; Wellness</a>
+        <a href="#" style="color:#00254A;font-weight:600;font-size:15px;text-decoration:none;">Drug &amp; Alcohol</a>
+        <a href="#" style="color:#00254A;font-weight:600;font-size:15px;text-decoration:none;">Paternity &amp; DNA</a>
+        <a href="#" style="color:#00254A;font-weight:600;font-size:15px;text-decoration:none;">STD Testing</a>
+        <a href="#" style="color:#00254A;font-weight:600;font-size:15px;text-decoration:none;">Dry Eyes</a>
+        <a href="#" style="color:#005A96;font-weight:700;font-size:15px;text-decoration:none;border-bottom:2px solid #F6871F;padding-bottom:2px;">Employer Solutions</a>
+      </nav>
+      <a href="#talk" style="display:flex;align-items:center;gap:7px;background:#F6871F;color:#fff;font-weight:700;font-size:14px;text-decoration:none;padding:11px 18px;border-radius:6px;flex-shrink:0;letter-spacing:.01em;" style-hover="background:#dd7510;">
+        <span class="ms" style="font-size:18px;">call</span>Call Us Now
+      </a>
+    </div>
+  </header>
+
+  <!-- hero (DARK blue band) -->
+  <section style="background:#00254A;position:relative;">
+    <div class="stack pad-sm" style="max-width:1200px;margin:0 auto;padding:72px 24px;display:flex;align-items:flex-start;gap:48px;">
+      <div style="flex:1.05;min-width:0;padding-top:8px;">
+        <h1 style="font-family:'Century Gothic','Jost',sans-serif;font-weight:800;font-size:50px;line-height:1.07;color:#fff;margin:0 0 18px;letter-spacing:-.02em;">Simplify your employee solutions.</h1>
+        <p style="font-size:19px;line-height:1.6;color:#bcd0e2;margin:0 0 32px;max-width:520px;">Your one-stop shop for business compliance and employee well-being — DOT and pre-employment testing, background checks, and workplace safety programs near you.</p>
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <a href="#solutions" style="display:inline-flex;align-items:center;gap:9px;background:#F6871F;color:#fff;font-family:'Century Gothic','Jost',sans-serif;font-weight:700;font-size:17px;text-decoration:none;padding:16px 30px;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,.22);" style-hover="background:#dd7510;">Explore Solutions<span class="ms" style="font-size:20px;">arrow_forward</span></a>
+          <a href="#talk" style="display:inline-flex;align-items:center;gap:9px;background:transparent;color:#fff;font-family:'Century Gothic','Jost',sans-serif;font-weight:700;font-size:16px;text-decoration:none;padding:15px 26px;border-radius:6px;border:1.5px solid rgba(255,255,255,.45);" style-hover="background:rgba(255,255,255,.08);"><span class="ms" style="font-size:19px;">call</span>Call Us Now</a>
+        </div>
+      </div>
+      <div style="flex:0.92;min-width:0;width:100%;">
+        <form onSubmit="{{ onSubmit }}" style="background:#fff;border-radius:16px;padding:34px 32px;box-shadow:0 26px 60px rgba(0,0,0,.34);">
+          <div style="text-align:center;margin-bottom:24px;">
+            <div style="color:#F6871F;font-weight:700;font-size:12px;letter-spacing:.13em;text-transform:uppercase;margin-bottom:7px;">Get started today</div>
+            <h2 style="font-family:'Century Gothic','Jost',sans-serif;font-weight:800;font-size:26px;color:#00254A;margin:0;letter-spacing:-.01em;">Request a consultation</h2>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:17px;">
+            <div>
+              <label style="display:block;font-weight:700;font-size:13px;color:#00254A;margin-bottom:7px;">Name <span style="color:#F6871F;">*</span></label>
+              <div class="grid2" style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+                <input type="text" placeholder="First name*" style="width:100%;border:1px solid #d6dde4;border-radius:8px;padding:12px 14px;font-size:15px;font-family:inherit;color:#243747;background:#fff;outline:none;" style-focus="border-color:#005A96;box-shadow:0 0 0 3px rgba(0,90,150,.12);">
+                <input type="text" placeholder="Last name*" style="width:100%;border:1px solid #d6dde4;border-radius:8px;padding:12px 14px;font-size:15px;font-family:inherit;color:#243747;background:#fff;outline:none;" style-focus="border-color:#005A96;box-shadow:0 0 0 3px rgba(0,90,150,.12);">
+              </div>
+            </div>
+            <div class="grid2" style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+              <div>
+                <label style="display:block;font-weight:700;font-size:13px;color:#00254A;margin-bottom:7px;">Company <span style="color:#F6871F;">*</span></label>
+                <input type="text" placeholder="Company*" style="width:100%;border:1px solid #d6dde4;border-radius:8px;padding:12px 14px;font-size:15px;font-family:inherit;color:#243747;background:#fff;outline:none;" style-focus="border-color:#005A96;box-shadow:0 0 0 3px rgba(0,90,150,.12);">
+              </div>
+              <div>
+                <label style="display:block;font-weight:700;font-size:13px;color:#00254A;margin-bottom:7px;">Zip Code <span style="color:#F6871F;">*</span></label>
+                <input type="text" placeholder="Zip code*" style="width:100%;border:1px solid #d6dde4;border-radius:8px;padding:12px 14px;font-size:15px;font-family:inherit;color:#243747;background:#fff;outline:none;" style-focus="border-color:#005A96;box-shadow:0 0 0 3px rgba(0,90,150,.12);">
+              </div>
+            </div>
+            <div class="grid2" style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+              <div>
+                <label style="display:block;font-weight:700;font-size:13px;color:#00254A;margin-bottom:7px;">Email <span style="color:#F6871F;">*</span></label>
+                <input type="email" placeholder="Email*" style="width:100%;border:1px solid #d6dde4;border-radius:8px;padding:12px 14px;font-size:15px;font-family:inherit;color:#243747;background:#fff;outline:none;" style-focus="border-color:#005A96;box-shadow:0 0 0 3px rgba(0,90,150,.12);">
+              </div>
+              <div>
+                <label style="display:block;font-weight:700;font-size:13px;color:#00254A;margin-bottom:7px;">Phone <span style="color:#F6871F;">*</span></label>
+                <input type="tel" placeholder="Phone*" style="width:100%;border:1px solid #d6dde4;border-radius:8px;padding:12px 14px;font-size:15px;font-family:inherit;color:#243747;background:#fff;outline:none;" style-focus="border-color:#005A96;box-shadow:0 0 0 3px rgba(0,90,150,.12);">
+              </div>
+            </div>
+            <div>
+              <label style="display:block;font-weight:700;font-size:13px;color:#00254A;margin-bottom:7px;">Message</label>
+              <textarea rows="4" placeholder="Tell us about your testing needs…" style="width:100%;border:1px solid #d6dde4;border-radius:8px;padding:12px 14px;font-size:15px;font-family:inherit;color:#243747;background:#fff;outline:none;resize:vertical;" style-focus="border-color:#005A96;box-shadow:0 0 0 3px rgba(0,90,150,.12);"></textarea>
+            </div>
+            <p style="font-size:11.5px;line-height:1.55;color:#9aa6b2;margin:0;">ARCpoint Labs does not provide legal or medical counsel to any agency, party, or patient. If you are in need of legal or medical counsel, we recommend you contact the appropriate professionals within your state of business or residence.</p>
+            <button type="button" style="width:100%;display:flex;align-items:center;justify-content:center;gap:8px;background:#F6871F;color:#fff;font-family:'Century Gothic','Jost',sans-serif;font-weight:700;font-size:16px;border:none;cursor:pointer;padding:15px 20px;border-radius:8px;letter-spacing:.02em;" style-hover="background:#dd7510;">Submit Request<span class="ms" style="font-size:19px;">send</span></button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- trust bar -->
+  <section style="background:#f4f7fa;border-bottom:1px solid #e7eaee;">
+    <div class="stack pad-sm" style="max-width:1200px;margin:0 auto;padding:22px 24px;display:flex;align-items:center;justify-content:center;gap:36px;flex-wrap:wrap;">
+      <span style="display:inline-flex;align-items:center;gap:9px;color:#00254A;font-weight:700;font-size:15px;"><span class="ms" style="font-size:22px;color:#005A96;">verified_user</span>DOT &amp; FMCSA Compliant</span>
+      <span style="display:inline-flex;align-items:center;gap:9px;color:#00254A;font-weight:700;font-size:15px;"><span class="ms" style="font-size:22px;color:#005A96;">groups</span>Nationally Recognized</span>
+      <span style="display:inline-flex;align-items:center;gap:9px;color:#00254A;font-weight:700;font-size:15px;"><span class="ms" style="font-size:22px;color:#005A96;">schedule</span>Fast Turnaround</span>
+      <span style="display:inline-flex;align-items:center;gap:9px;color:#00254A;font-weight:700;font-size:15px;"><span class="ms" style="font-size:22px;color:#005A96;">location_on</span>100+ Locations</span>
+    </div>
+  </section>
+
+  <!-- saving you time, money & resources (one-stop list) -->
+  <section style="background:#fff;padding:84px 24px;">
+    <div class="stack" style="max-width:1200px;margin:0 auto;display:flex;gap:56px;align-items:flex-start;">
+      <div style="flex:1;min-width:0;">
+        <div style="color:#005A96;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px;">One-stop shop</div>
+        <h2 style="font-family:'Century Gothic','Jost',sans-serif;font-weight:800;font-size:36px;line-height:1.1;color:#00254A;margin:0 0 18px;letter-spacing:-.02em;">Saving you time, money &amp; resources</h2>
+        <p style="font-size:18px;line-height:1.65;color:#5b6b7a;margin:0 0 28px;">We are proud to offer a full suite of employer solutions — drug &amp; alcohol testing, background checks, DOT compliance, supervisor training, mobile testing, and more — all coordinated through your local ARCpoint Labs.</p>
+        <a href="#talk" style="display:inline-flex;align-items:center;gap:9px;background:#F6871F;color:#fff;font-family:'Century Gothic','Jost',sans-serif;font-weight:700;font-size:16px;text-decoration:none;padding:15px 28px;border-radius:6px;" style-hover="background:#dd7510;">Let's Connect<span class="ms" style="font-size:19px;">arrow_forward</span></a>
+      </div>
+      <div style="flex:1.1;min-width:0;">
+        <div class="check2" style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+          <sc-for list="{{ capabilities }}" as="c" hint-placeholder-count="8">
+            <div style="display:flex;align-items:center;gap:11px;background:#f4f7fa;border:1px solid #e7eaee;border-radius:10px;padding:15px 16px;">
+              <span class="ms" style="font-size:22px;color:#005A96;font-variation-settings:'FILL' 1;flex-shrink:0;">check_circle</span>
+              <span style="font-weight:600;color:#00254A;font-size:15px;line-height:1.25;">{{ c }}</span>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- stay compliant, stay safe (royal blue feature block) -->
+  <section style="background:#005A96;">
+    <div class="stack pad-sm" style="max-width:1200px;margin:0 auto;padding:76px 24px;display:flex;align-items:center;gap:56px;">
+      <div style="flex:1;min-width:0;width:100%;">
+        <img src="assets/compliance.jpg" alt="Team reviewing workplace compliance" style="width:100%;height:380px;object-fit:cover;border-radius:14px;display:block;box-shadow:0 18px 40px rgba(0,0,0,.20);">
+      </div>
+      <div style="flex:1;min-width:0;">
+        <div style="color:#bfe0f5;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px;">Workplace safety</div>
+        <h2 style="font-family:'Century Gothic','Jost',sans-serif;font-weight:800;font-size:34px;line-height:1.1;color:#fff;margin:0 0 16px;letter-spacing:-.02em;">Stay compliant, stay safe</h2>
+        <p style="font-size:18px;line-height:1.65;color:#d6e6f3;margin:0 0 24px;max-width:480px;">A drug-free workplace protects your people and your bottom line. We help you build and maintain DOT and non-DOT programs that keep you compliant, reduce risk, and foster a culture of accountability.</p>
+        <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:28px;">
+          <div style="display:flex;align-items:center;gap:11px;color:#eaf4fb;font-size:16px;font-weight:600;"><span class="ms" style="font-size:21px;color:#F6871F;font-variation-settings:'FILL' 1;">check_circle</span>Reduce accidents and liability exposure</div>
+          <div style="display:flex;align-items:center;gap:11px;color:#eaf4fb;font-size:16px;font-weight:600;"><span class="ms" style="font-size:21px;color:#F6871F;font-variation-settings:'FILL' 1;">check_circle</span>Meet federal and state testing mandates</div>
+          <div style="display:flex;align-items:center;gap:11px;color:#eaf4fb;font-size:16px;font-weight:600;"><span class="ms" style="font-size:21px;color:#F6871F;font-variation-settings:'FILL' 1;">check_circle</span>Protect productivity and morale</div>
+        </div>
+        <a href="#" style="display:inline-flex;align-items:center;gap:9px;background:#F6871F;color:#fff;font-family:'Century Gothic','Jost',sans-serif;font-weight:700;font-size:16px;text-decoration:none;padding:14px 26px;border-radius:6px;" style-hover="background:#dd7510;">Read Case Study<span class="ms" style="font-size:19px;">arrow_forward</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- reviews slider -->
+  <section style="background:#fff;padding:84px 24px;">
+    <div style="max-width:820px;margin:0 auto;text-align:center;">
+      <div style="color:#005A96;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px;">Client reviews</div>
+      <h2 style="font-family:'Century Gothic','Jost',sans-serif;font-weight:800;font-size:36px;color:#00254A;margin:0 0 40px;letter-spacing:-.02em;">Trusted by employers nationwide</h2>
+      <div style="position:relative;border:1px solid #e7eaee;border-radius:16px;padding:48px 56px;background:#fafbfc;">
+        <span class="ms" style="font-size:42px;color:#2288C9;opacity:.5;">format_quote</span>
+        <p style="font-family:'Century Gothic','Jost',sans-serif;font-weight:500;font-size:22px;line-height:1.5;color:#243747;margin:8px 0 28px;">{{ cur.quote }}</p>
+        <div style="display:flex;align-items:center;justify-content:center;gap:14px;">
+          <div style="width:48px;height:48px;border-radius:50%;background:#00254A;color:#fff;font-family:'Century Gothic','Jost',sans-serif;font-weight:700;font-size:18px;display:flex;align-items:center;justify-content:center;">{{ cur.initial }}</div>
+          <div style="text-align:left;">
+            <div style="font-weight:700;color:#00254A;font-size:16px;">{{ cur.name }}</div>
+            <div style="color:#8a97a4;font-size:14px;">{{ cur.role }}</div>
+          </div>
+        </div>
+        <button onClick="{{ prev }}" aria-label="Previous review" style="position:absolute;left:14px;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid #e2e7ec;background:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;" style-hover="background:#f1f4f7;"><span class="ms" style="font-size:24px;color:#00254A;">chevron_left</span></button>
+        <button onClick="{{ next }}" aria-label="Next review" style="position:absolute;right:14px;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid #e2e7ec;background:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;" style-hover="background:#f1f4f7;"><span class="ms" style="font-size:24px;color:#00254A;">chevron_right</span></button>
+      </div>
+      <div style="display:flex;gap:9px;justify-content:center;margin-top:24px;">
+        <sc-for list="{{ dots }}" as="d" hint-placeholder-count="3">
+          <button onClick="{{ d.go }}" aria-label="Go to review" style="width:10px;height:10px;border-radius:50%;border:none;cursor:pointer;padding:0;background:{{ d.bg }};"></button>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <!-- business solutions grid (6 cards) -->
+  <section id="solutions" style="background:#f4f7fa;padding:84px 24px;">
+    <div style="max-width:1200px;margin:0 auto;">
+      <div style="text-align:center;max-width:680px;margin:0 auto 48px;">
+        <div style="color:#005A96;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px;">Business solutions</div>
+        <h2 style="font-family:'Century Gothic','Jost',sans-serif;font-weight:800;font-size:36px;color:#00254A;margin:0 0 14px;letter-spacing:-.02em;">Solutions for hiring, compliance &amp; well-being</h2>
+        <p style="font-size:18px;line-height:1.6;color:#5b6b7a;margin:0;">Everything your business needs to hire confidently, stay compliant, and protect your workforce.</p>
+      </div>
+      <div class="grid3" style="display:grid;grid-template-columns:repeat(3,1fr);gap:22px;">
+        <sc-for list="{{ solutions }}" as="s" hint-placeholder-count="6">
+          <div style="border:1px solid #e7eaee;border-radius:14px;padding:30px 26px;background:#fff;display:flex;flex-direction:column;height:100%;transition:box-shadow .18s,transform .18s;" style-hover="box-shadow:0 16px 36px rgba(0,37,74,.10);transform:translateY(-3px);">
+            <div style="width:58px;height:58px;border-radius:14px;background:#e6edf3;display:flex;align-items:center;justify-content:center;margin-bottom:20px;">
+              <span class="ms" style="font-size:30px;color:#00254A;font-variation-settings:'FILL' 1;">{{ s.icon }}</span>
+            </div>
+            <h3 style="font-family:'Century Gothic','Jost',sans-serif;font-weight:700;font-size:19px;color:#00254A;margin:0 0 10px;">{{ s.title }}</h3>
+            <p style="font-size:15px;line-height:1.55;color:#5b6b7a;margin:0 0 18px;flex:1;">{{ s.desc }}</p>
+            <a href="#" style="color:#F6871F;font-weight:700;font-size:14.5px;text-decoration:none;display:inline-flex;align-items:center;gap:5px;">Learn more<span class="ms" style="font-size:17px;">arrow_forward</span></a>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <!-- let's talk stat CTA band (dark blue) -->
+  <section id="talk" style="background:#00254A;">
+    <div class="stack pad-sm" style="max-width:1200px;margin:0 auto;padding:72px 24px;display:flex;align-items:center;gap:56px;">
+      <div style="flex:1;min-width:0;text-align:center;">
+        <div style="font-family:'Century Gothic','Jost',sans-serif;font-weight:800;font-size:88px;line-height:1;color:#F6871F;letter-spacing:-.03em;">70%</div>
+        <div style="color:#bcd0e2;font-size:17px;line-height:1.5;margin-top:10px;max-width:320px;margin-left:auto;margin-right:auto;">of substance users are employed — putting unprepared workplaces at real risk.</div>
+      </div>
+      <div style="width:1px;align-self:stretch;background:rgba(255,255,255,.14);" class="hide-sm"></div>
+      <div style="flex:1.3;min-width:0;">
+        <h2 style="font-family:'Century Gothic','Jost',sans-serif;font-weight:800;font-size:38px;line-height:1.1;color:#fff;margin:0 0 16px;letter-spacing:-.02em;">Is your company at risk? Let's talk.</h2>
+        <p style="font-size:18px;line-height:1.6;color:#bcd0e2;margin:0 0 28px;max-width:480px;">Get a free consultation and a workplace testing plan tailored to your industry, headcount, and compliance requirements.</p>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;">
+          <a href="#" style="display:inline-flex;align-items:center;gap:9px;background:#F6871F;color:#fff;font-family:'Century Gothic','Jost',sans-serif;font-weight:700;font-size:16px;text-decoration:none;padding:15px 28px;border-radius:6px;" style-hover="background:#dd7510;">Contact Us Today<span class="ms" style="font-size:19px;">arrow_forward</span></a>
+          <a href="#" style="display:inline-flex;align-items:center;gap:9px;background:transparent;color:#fff;font-family:'Century Gothic','Jost',sans-serif;font-weight:700;font-size:16px;text-decoration:none;padding:14px 26px;border-radius:6px;border:1.5px solid rgba(255,255,255,.45);" style-hover="background:rgba(255,255,255,.08);"><span class="ms" style="font-size:19px;">call</span>(864) 271-3210</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ accordion -->
+  <section style="background:#fff;padding:84px 24px;">
+    <div style="max-width:860px;margin:0 auto;">
+      <div style="text-align:center;margin-bottom:44px;">
+        <div style="color:#005A96;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px;">FAQ</div>
+        <h2 style="font-family:'Century Gothic','Jost',sans-serif;font-weight:800;font-size:36px;color:#00254A;margin:0;letter-spacing:-.02em;">Employer questions, answered</h2>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:14px;">
+        <sc-for list="{{ faqs }}" as="f" hint-placeholder-count="5">
+          <div style="background:#00254A;border-radius:12px;overflow:hidden;">
+            <button onClick="{{ f.toggle }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;background:none;border:none;cursor:pointer;text-align:left;padding:22px 26px;">
+              <span style="font-family:'Century Gothic','Jost',sans-serif;font-weight:600;font-size:17.5px;color:#fff;">{{ f.q }}</span>
+              <span class="ms" style="font-size:26px;color:#F6871F;flex-shrink:0;">{{ f.icon }}</span>
+            </button>
+            <sc-if value="{{ f.open }}" hint-placeholder-val="{{ false }}">
+              <div style="padding:0 26px 24px;">
+                <p style="font-size:16px;line-height:1.65;color:#bcd0e2;margin:0;">{{ f.a }}</p>
+              </div>
+            </sc-if>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <!-- footer (dark blue — B2B) -->
+  <footer style="background:#00254A;color:#bcd0e2;">
+    <div class="stack pad-sm" style="max-width:1200px;margin:0 auto;padding:60px 24px 40px;display:flex;gap:48px;flex-wrap:wrap;">
+      <div style="flex:1.4;min-width:240px;">
+        <div style="font-family:'Century Gothic','Jost',sans-serif;font-weight:800;font-size:24px;color:#fff;margin-bottom:18px;">arcpoint labs</div>
+        <div style="display:flex;align-items:center;gap:9px;font-size:16px;margin-bottom:8px;"><span class="ms" style="font-size:19px;color:#7fb3da;">call</span>(864) 271-3210</div>
+        <div style="display:flex;align-items:flex-start;gap:9px;font-size:15px;line-height:1.5;"><span class="ms" style="font-size:19px;color:#7fb3da;">location_on</span>101 N Main St, Ste 789<br>Greenville, SC 29690</div>
+      </div>
+      <div style="flex:1;min-width:160px;">
+        <div style="font-family:'Century Gothic','Jost',sans-serif;color:#F6871F;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:18px;">Quick Links</div>
+        <div style="display:flex;flex-direction:column;gap:11px;">
+          <sc-for list="{{ quickLinks }}" as="l" hint-placeholder-count="6">
+            <a href="#" style="color:#bcd0e2;font-size:15px;text-decoration:none;" style-hover="color:#fff;">{{ l }}</a>
+          </sc-for>
+        </div>
+      </div>
+      <div style="flex:1;min-width:160px;">
+        <div style="font-family:'Century Gothic','Jost',sans-serif;color:#F6871F;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:18px;">Company</div>
+        <div style="display:flex;flex-direction:column;gap:11px;">
+          <sc-for list="{{ companyLinks }}" as="l" hint-placeholder-count="4">
+            <a href="#" style="color:#bcd0e2;font-size:15px;text-decoration:none;" style-hover="color:#fff;">{{ l }}</a>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+    <div style="border-top:1px solid rgba(255,255,255,.14);">
+      <div style="max-width:1200px;margin:0 auto;padding:18px 24px;font-size:13px;color:#7fb3da;">© 2026 ARCpoint Labs. All rights reserved.</div>
+    </div>
+  </footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { faqOpen: 0, review: 0 };
+
+  renderVals() {
+    const capabilities = [
+      'Pre-Employment Drug Testing',
+      'DOT & Non-DOT Compliance',
+      'Background Checks',
+      'Random Drug Testing Programs',
+      'Signs & Symptoms Training',
+      'Supervisor Training',
+      'Employee Assistance Programs',
+      'Mobile & On-Site Testing',
+    ];
+    const solutions = [
+      { icon: 'fact_check', title: 'Background Checks', desc: 'Thorough pre-employment and ongoing background screening so you can hire with confidence.' },
+      { icon: 'local_shipping', title: 'DOT Compliance', desc: 'DOT and FMCSA-compliant testing, physicals, and Clearinghouse support for regulated fleets.' },
+      { icon: 'science', title: 'Drug & Alcohol Testing', desc: 'Pre-employment, random, post-accident, and reasonable-suspicion testing programs.' },
+      { icon: 'diversity_3', title: 'Employee Assistance', desc: 'Confidential EAP resources that support employee well-being, retention, and productivity.' },
+      { icon: 'school', title: 'Signs & Symptoms Training', desc: 'Reasonable-suspicion training that equips supervisors to recognize and document impairment.' },
+      { icon: 'gavel', title: 'Policy Development', desc: 'Clear, defensible drug & alcohol policies tailored to your industry and compliance needs.' },
+    ];
+    const reviews = [
+      { quote: 'ARCpoint took our entire DOT program off our plate. Scheduling, results, and compliance records are finally in one place — and audits are stress-free.', name: 'Karen M.', role: 'HR Director, Logistics', initial: 'K' },
+      { quote: 'Fast, professional, and genuinely consultative. They built a testing policy that fit our headcount and kept us compliant from day one.', name: 'David L.', role: 'Operations Manager, Construction', initial: 'D' },
+      { quote: 'Their on-site mobile testing saved us countless hours of lost productivity. The team is responsive and incredibly easy to work with.', name: 'Renee S.', role: 'Safety Lead, Manufacturing', initial: 'R' },
+    ];
+    const ri = this.state.review;
+    const dots = reviews.map((_, i) => ({
+      bg: i === ri ? '#F6871F' : '#cdd6df',
+      go: () => this.setState({ review: i }),
+    }));
+    const faqsData = [
+      { q: 'Do you handle DOT and FMCSA Clearinghouse requirements?', a: 'Yes. We manage DOT and non-DOT drug & alcohol testing, DOT physicals, and FMCSA Clearinghouse queries and reporting so your regulated drivers stay fully compliant.' },
+      { q: 'Can you set up a random testing program for our company?', a: 'Absolutely. We administer compliant random selection pools, schedule notifications, and maintain the documentation you need to demonstrate a defensible program.' },
+      { q: 'Do you offer on-site or mobile testing?', a: 'We do. Our mobile collection teams can come to your worksite for pre-employment, random, post-accident, and reasonable-suspicion testing — minimizing downtime.' },
+      { q: 'How fast are results returned to employers?', a: 'Negative results are typically available within one to two business days, with secure electronic reporting and a dedicated point of contact for your account.' },
+      { q: 'Can you help us write a drug-free workplace policy?', a: 'Yes. Our team develops clear, legally sound DOT and non-DOT policies tailored to your industry, then supports rollout and supervisor training.' },
+    ];
+    const faqs = faqsData.map((f, i) => ({
+      q: f.q, a: f.a,
+      open: i === this.state.faqOpen,
+      icon: i === this.state.faqOpen ? 'remove' : 'add',
+      toggle: () => this.setState({ faqOpen: this.state.faqOpen === i ? -1 : i }),
+    }));
+    return {
+      capabilities, solutions, dots, faqs,
+      onSubmit: (e) => e.preventDefault(),
+      cur: reviews[ri],
+      next: () => this.setState({ review: (ri + 1) % reviews.length }),
+      prev: () => this.setState({ review: (ri - 1 + reviews.length) % reviews.length }),
+      quickLinks: ['About Us', 'View Blog', 'View Webinars', 'Frequently Asked Questions', 'Contact Us', 'Sitemap', 'Careers'],
+      companyLinks: ['Awards & Accolades', 'Credentials & Partners', 'Become a Franchise Owner', 'Privacy Policy'],
+    };
+  }
+}
+</script>
+</body>
+</html>
