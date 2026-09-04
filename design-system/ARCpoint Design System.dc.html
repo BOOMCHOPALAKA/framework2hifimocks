@@ -1,0 +1,1341 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&amp;display=swap" rel="stylesheet">
+  <script src="./image-slot.js"></script>
+  <style>
+    body { margin: 0; background: #EEF0F2; }
+    a { color: #005A96; }
+    a:hover { color: #00254A; }
+  </style>
+</helmet>
+
+
+<div style="font-family: Roboto, Arial, Helvetica, sans-serif; color: #00254A; background: #EEF0F2; padding: 48px 24px 96px; -webkit-font-smoothing: antialiased">
+  <div style="max-width: 1120px; margin: 0 auto">
+
+    <div style="border-bottom: 3px solid #00254A; padding-bottom: 20px; margin-bottom: 12px">
+      <div style="font-size: 12px; font-weight: 700; letter-spacing: .16em; color: #005A96; margin-bottom: 10px">ARCPOINT LABS &nbsp;/&nbsp; FRAMEWORK 2</div>
+      <h1 style="font-size: 48px; line-height: 1.08; font-weight: 900; margin: 0; letter-spacing: -.01em">ARCpoint Framework 2<br>Proposed Design System</h1>
+      <div style="font-size: 16px; line-height: 1.6; margin: 14px 0 0; max-width: 62ch; color: #00254A"><div>The design system for the ARCpoint website. All the reusable blocks and</div><div>components that make up the site, redesigned to the new look and feel, in</div><div>one place.</div></div>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 10px 18px; margin-bottom: 56px; font-size: 13px; line-height: 1.5">
+      <span style="display: inline-flex; align-items: center; gap: 8px; border: 1px solid #F6871F; background: #FFF6EC; padding: 8px 12px; border-radius: 2px; font-weight: 500">
+        <span style="width: 12px; height: 12px; background: #F6871F; border-radius: 2px; flex: none"></span>
+        Orange shown is provisional pending final brand hex.
+      </span>
+      <span style="display: inline-flex; align-items: center; border: 1px solid #C0BDBA; padding: 8px 12px; border-radius: 2px; color: #00254A">Type set in Roboto — interim choice while brand-font licensing is unresolved.</span>
+      <span style="display: inline-flex; align-items: center; border: 1px solid #C0BDBA; padding: 8px 12px; border-radius: 2px; color: #00254A">All copy, names, and prices are placeholder — layout approval only.</span>
+    </div>
+
+
+    <!-- ================= FOUNDATIONS ================= -->
+    <div style="margin: 0 0 26px; break-after: avoid; border-bottom: 2px solid #005A96; padding-bottom: 10px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px">
+      <span style="font-size: 24px; font-weight: 900; color: #00254A; letter-spacing: -.01em">Foundations</span>
+      <span style="font-size: 14px; color: #46688A; line-height: 1.4">Tokens and states the blocks are built from.</span>
+    </div>
+
+    <div style="margin-bottom: 52px">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 4px">
+        <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">F1</span>
+        <span style="font-size: 14px; font-weight: 700; color: #00254A">Color tokens</span>
+        <span style="font-size: 13px; color: #005A96">Sourced from Brand Standards p.7.</span>
+      </div>
+      <div style="font-size: 12.5px; color: #46688A; margin: 0 0 12px; line-height: 1.45">No teal anywhere. Orange is the only action color.</div>
+
+      <div style="border: 1px solid #C0BDBA; background: #fff; padding: 40px 32px">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 20px">
+        <div style="border: 1px solid #C0BDBA; border-radius: 2px; overflow: hidden">
+          <div style="height: 76px; background: #00254A"></div>
+          <div style="padding: 12px 14px 14px">
+            <div style="font-size: 14px; font-weight: 700; color: #00254A">Dark Blue</div>
+            <div style="font-size: 13px; color: #00254A; font-variant-numeric: tabular-nums; margin-top: 2px">#00254A</div>
+            <div style="font-size: 12.5px; color: #46688A; margin-top: 6px; line-height: 1.4">Structure, dark bands, footer</div>
+          </div>
+        </div>
+        <div style="border: 1px solid #C0BDBA; border-radius: 2px; overflow: hidden">
+          <div style="height: 76px; background: #005A96"></div>
+          <div style="padding: 12px 14px 14px">
+            <div style="font-size: 14px; font-weight: 700; color: #00254A">Royal Blue</div>
+            <div style="font-size: 13px; color: #005A96; font-variant-numeric: tabular-nums; margin-top: 2px">#005A96</div>
+            <div style="font-size: 12.5px; color: #46688A; margin-top: 6px; line-height: 1.4">Brand blue, headings on white</div>
+          </div>
+        </div>
+        <div style="border: 1px solid #C0BDBA; border-radius: 2px; overflow: hidden">
+          <div style="height: 76px; background: #F6871F"></div>
+          <div style="padding: 12px 14px 14px">
+            <div style="font-size: 14px; font-weight: 700; color: #00254A">Orange <span style="font-size: 11px; font-weight: 700; color: #46688A">[PROVISIONAL]</span></div>
+            <div style="font-size: 13px; color: #00254A; font-variant-numeric: tabular-nums; margin-top: 2px">#F6871F</div>
+            <div style="font-size: 12.5px; color: #46688A; margin-top: 6px; line-height: 1.4">Action only — primary buttons</div>
+          </div>
+        </div>
+        <div style="border: 1px solid #C0BDBA; border-radius: 2px; overflow: hidden">
+          <div style="height: 76px; background: #C0BDBA"></div>
+          <div style="padding: 12px 14px 14px">
+            <div style="font-size: 14px; font-weight: 700; color: #00254A">Gray</div>
+            <div style="font-size: 13px; color: #00254A; font-variant-numeric: tabular-nums; margin-top: 2px">#C0BDBA</div>
+            <div style="font-size: 12.5px; color: #46688A; margin-top: 6px; line-height: 1.4">Borders and hairlines only</div>
+          </div>
+        </div>
+        <div style="border: 1px solid #C0BDBA; border-radius: 2px; overflow: hidden">
+          <div style="height: 76px; background: #F5F3F0"></div>
+          <div style="padding: 12px 14px 14px">
+            <div style="font-size: 14px; font-weight: 700; color: #00254A">Surface <span style="font-size: 11px; font-weight: 700; color: #46688A">[REC]</span></div>
+            <div style="font-size: 13px; color: #00254A; font-variant-numeric: tabular-nums; margin-top: 2px">#F5F3F0</div>
+            <div style="font-size: 12.5px; color: #46688A; margin-top: 6px; line-height: 1.4">Light neutral band</div>
+          </div>
+        </div>
+        <div style="border: 1px solid #C0BDBA; border-radius: 2px; overflow: hidden">
+          <div style="height: 76px; background: #fff"></div>
+          <div style="padding: 12px 14px 14px">
+            <div style="font-size: 14px; font-weight: 700; color: #00254A">White</div>
+            <div style="font-size: 13px; color: #00254A; font-variant-numeric: tabular-nums; margin-top: 2px">#FFFFFF</div>
+            <div style="font-size: 12.5px; color: #46688A; margin-top: 6px; line-height: 1.4">Primary page ground</div>
+          </div>
+        </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-bottom: 52px">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 4px">
+        <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">F2</span>
+        <span style="font-size: 14px; font-weight: 700; color: #00254A">Type ramp</span>
+        <span style="font-size: 13px; color: #005A96">Roboto throughout.</span>
+      </div>
+      <div style="font-size: 12.5px; color: #46688A; margin: 0 0 12px; line-height: 1.45">Interim typeface while brand-font web licensing is unresolved.</div>
+
+      <div style="border: 1px solid #C0BDBA; background: #fff; padding: 40px 32px">
+        <div style="display: flex; flex-direction: column; gap: 22px">
+          <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 20px; border-bottom: 1px solid #C0BDBA; padding-bottom: 18px">
+            <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #46688A; flex: 0 0 130px">H1 / 48 / BOLD</span>
+            <span style="font-size: 48px; font-weight: 700; color: #00254A; line-height: 1.1; letter-spacing: -.01em">Testing made simple</span>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 20px; border-bottom: 1px solid #C0BDBA; padding-bottom: 18px">
+            <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #46688A; flex: 0 0 130px">H2 / 36 / BOLD</span>
+            <span style="font-size: 36px; font-weight: 700; color: #005A96; line-height: 1.15">Our Featured Tests</span>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 20px; border-bottom: 1px solid #C0BDBA; padding-bottom: 18px">
+            <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #46688A; flex: 0 0 130px">H3 / 28 / BOLD</span>
+            <span style="font-size: 28px; font-weight: 700; color: #005A96; line-height: 1.2">Tips for Success</span>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 20px; border-bottom: 1px solid #C0BDBA; padding-bottom: 18px">
+            <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #46688A; flex: 0 0 130px">BODY / 16 / REG</span>
+            <span style="font-size: 16px; color: #00254A; line-height: 1.7; max-width: 52ch">Clear, readable body copy at a comfortable line height. No hyphenation, per the brand guide copy rule.</span>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 20px">
+            <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #46688A; flex: 0 0 130px">CAPTION / 13</span>
+            <span style="font-size: 13px; color: #00254A">Small print, dates, and helper text — dark blue, never gray.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-bottom: 52px">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 4px">
+        <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">F3</span>
+        <span style="font-size: 14px; font-weight: 700; color: #00254A">Buttons &amp; states</span>
+        <span style="font-size: 13px; color: #005A96">Three variants, three states.</span>
+      </div>
+      <div style="font-size: 12.5px; color: #46688A; margin: 0 0 12px; line-height: 1.45">Hover shade is provisional pending the final orange.</div>
+
+      <div style="border: 1px solid #C0BDBA; background: #fff; padding: 40px 32px">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 18px; align-items: start">
+          <div style="display: flex; flex-direction: column; gap: 12px">
+            <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #46688A">PRIMARY / DEFAULT</span>
+            <span style="display: inline-block; border: 2px solid transparent; background: {{ orange }}; color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 12px 24px; border-radius: 3px">Schedule A Test</span>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 12px">
+            <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #46688A">PRIMARY / HOVER</span>
+            <span style="display: inline-block; border: 2px solid transparent; background: #D9740F; color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 12px 24px; border-radius: 3px">Schedule A Test</span>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 12px">
+            <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #46688A">PRIMARY / DISABLED</span>
+            <span style="display: inline-block; border: 2px solid transparent; background: #C0BDBA; color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 12px 24px; border-radius: 3px">Schedule A Test</span>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 12px">
+            <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #46688A">SECONDARY / DEFAULT</span>
+            <span style="display: inline-block; border: 2px solid #005A96; background: transparent; color: #005A96; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 12px 24px; border-radius: 3px">How It Works</span>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 12px">
+            <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #46688A">SECONDARY / HOVER</span>
+            <span style="display: inline-block; border: 2px solid #005A96; background: #005A96; color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 12px 24px; border-radius: 3px">How It Works</span>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 12px">
+            <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #46688A">SECONDARY / DISABLED</span>
+            <span style="display: inline-block; border: 2px solid #C0BDBA; background: transparent; color: #46688A; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 12px 24px; border-radius: 3px">How It Works</span>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 12px; background: #00254A; padding: 16px; border-radius: 2px">
+            <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; opacity: .75">GHOST / DEFAULT</span>
+            <span style="display: inline-block; border: 2px solid #fff; background: transparent; color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .06em; padding: 12px 24px; border-radius: 3px">(864) 271-3210</span>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 12px; background: #00254A; padding: 16px; border-radius: 2px">
+            <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; opacity: .75">GHOST / HOVER</span>
+            <span style="display: inline-block; border: 2px solid #fff; background: #fff; color: #00254A; font-size: 13px; font-weight: 700; letter-spacing: .06em; padding: 12px 24px; border-radius: 3px">(864) 271-3210</span>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 12px; background: #00254A; padding: 16px; border-radius: 2px">
+            <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; opacity: .75">GHOST / DISABLED</span>
+            <span style="display: inline-block; border: 2px solid rgba(255,255,255,.4); background: transparent; color: rgba(255,255,255,.45); font-size: 13px; font-weight: 700; letter-spacing: .06em; padding: 12px 24px; border-radius: 3px">(864) 271-3210</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-bottom: 60px">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 4px">
+        <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">F4</span>
+        <span style="font-size: 14px; font-weight: 700; color: #00254A">Icons &amp; links</span>
+        <span style="font-size: 13px; color: #005A96">One icon language, two grounds.</span>
+      </div>
+      <div style="font-size: 12.5px; color: #46688A; margin: 0 0 12px; line-height: 1.45">Line weight 1.5, royal on white and white on dark blue.</div>
+
+      <div style="border: 1px solid #C0BDBA; background: #fff">
+        <div style="padding: 34px 32px; display: flex; flex-wrap: wrap; gap: 30px; align-items: center">
+          <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#005A96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-9.2A3.9 3.9 0 0 1 12 8a3.9 3.9 0 0 1 7 2.8C19 15.6 12 20 12 20Z"></path></svg>
+          <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#005A96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"></path><path d="M10 3v10.5a2.8 2.8 0 0 0 4 2.5 2.8 2.8 0 0 0 0-5"></path><path d="M14 3v9"></path></svg>
+          <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#005A96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.5V12l3 2"></path></svg>
+          <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#005A96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Z"></path><circle cx="12" cy="10" r="2.3"></circle></svg>
+          <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#005A96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v10"></path><path d="M7.5 10 12 14.5 16.5 10"></path><path d="M5 19h14"></path></svg>
+          <span style="font-size: 16px; color: #00254A">Text link: <a href="#" style="color: #005A96; font-weight: 700; text-decoration: underline; text-underline-offset: 3px">Contact Us Today</a></span>
+        </div>
+        <div style="background: #00254A; padding: 34px 32px; display: flex; flex-wrap: wrap; gap: 30px; align-items: center">
+          <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-9.2A3.9 3.9 0 0 1 12 8a3.9 3.9 0 0 1 7 2.8C19 15.6 12 20 12 20Z"></path></svg>
+          <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"></path><path d="M10 3v10.5a2.8 2.8 0 0 0 4 2.5 2.8 2.8 0 0 0 0-5"></path><path d="M14 3v9"></path></svg>
+          <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.5V12l3 2"></path></svg>
+          <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Z"></path><circle cx="12" cy="10" r="2.3"></circle></svg>
+          <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v10"></path><path d="M7.5 10 12 14.5 16.5 10"></path><path d="M5 19h14"></path></svg>
+          <span style="font-size: 16px; color: #fff">Text link on dark: <a href="#" style="color: #fff; font-weight: 700; text-decoration: underline; text-underline-offset: 3px">Contact Us Today</a></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= PART A ================= -->
+    <div style="margin: 0 0 26px; border-bottom: 2px solid #005A96; padding-bottom: 10px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px">
+      <span style="font-size: 24px; font-weight: 900; color: #00254A; letter-spacing: -.01em">Part A — Built blocks</span>
+      <span style="font-size: 14px; color: #46688A; line-height: 1.4">Live on staging, shown for reference. No approval needed.</span>
+    </div>
+
+    <div style="margin-bottom: 44px">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 4px">
+        <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">A1</span>
+        <span style="font-size: 14px; font-weight: 700; color: #00254A">Site header</span>
+        <span style="font-size: 13px; color: #005A96">One royal #005A96 band, white rule above the nav.</span>
+      </div>
+      <div style="font-size: 12.5px; color: #46688A; margin: 0 0 12px; line-height: 1.45">Used on: all 48 pages (site chrome).</div>
+
+      <div style="border: 1px solid #C0BDBA; background: #fff">
+        <div style="background: #005A96; padding: 18px 22px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px">
+          <img src="https://env-arcpointlabscom-staging.kinsta.cloud/anytown-usa/wp-content/themes/arcpointchild/img/logo/apl-20-years-white.png" alt="ARCpoint Labs — 20 Years of Trusted Service" style="height: 46px; width: auto; flex: none">
+          <div style="display: flex; flex-direction: column; gap: 4px; color: #fff; font-size: 12.5px; line-height: 1.3; flex: 1 1 200px">
+            <span style="display: inline-flex; align-items: center; gap: 7px; flex-wrap: wrap"><img src="https://env-arcpointlabscom-staging.kinsta.cloud/anytown-usa/wp-content/themes/arcpointchild/img/header/header_location_b2c.svg" alt="" style="width: 13px; height: 13px; flex: none">ARCpoint Labs of Anytown USA <a href="#" style="color: {{ orange }}; font-size: 12.5px; text-decoration: underline; text-underline-offset: 2px">change location</a></span>
+            <span style="display: inline-flex; align-items: center; gap: 7px"><img src="https://env-arcpointlabscom-staging.kinsta.cloud/anytown-usa/wp-content/themes/arcpointchild/img/header/header_phone_b2c.svg" alt="" style="width: 13px; height: 13px; flex: none">(864) 271-3210</span>
+          </div>
+          <div style="flex: 1 1 220px; display: flex; align-items: center; gap: 10px; background: #fff; border-radius: 999px; padding: 12px 20px; color: #46688A; font-size: 14px">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="{{ orange }}" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4 4"></path></svg>
+            Search for tests…
+          </div>
+          <a href="#" style="display: inline-block; text-decoration: none; border: 2px solid transparent; background: {{ orange }}; color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 11px 22px; border-radius: 3px; flex: none">View All Tests</a>
+        </div>
+        <div style="background: #005A96; padding: 0 22px 18px">
+          <div style="border-top: 2px solid #fff; padding-top: 18px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 30px; font-size: 14.5px; font-weight: 500">
+          <a href="#" style="color: #fff; text-decoration: none">Health &amp; Wellness</a>
+          <a href="#" style="color: #fff; text-decoration: none">Drug &amp; Alcohol</a>
+          <a href="#" style="color: #fff; text-decoration: none">Paternity &amp; DNA</a>
+          <a href="#" style="color: #fff; text-decoration: none">STD</a>
+          <a href="#" style="color: #fff; text-decoration: none">Dry Eyes</a>
+          <a href="#" style="color: #fff; text-decoration: none">Occupational Health</a>
+            <a href="#" style="color: #fff; text-decoration: none">Employer Solutions</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-bottom: 44px">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 4px">
+        <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">A2</span>
+        <span style="font-size: 14px; font-weight: 700; color: #00254A">Interior hero (desktop)</span>
+        <span style="font-size: 13px; color: #005A96">Headline on the dark band, photo contained beside it.</span>
+      </div>
+      <div style="font-size: 12.5px; color: #46688A; margin: 0 0 12px; line-height: 1.45">Used on: 47 of 48 pages — every page except home.</div>
+
+      <div style="border: 1px solid #C0BDBA; background: #00254A; padding: 44px 40px">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px; align-items: center; max-width: 1000px; margin: 0 auto">
+          <div>
+            <h1 style="color: #fff; font-size: 38px; line-height: 1.1; font-weight: 700; margin: 0 0 16px; letter-spacing: -.01em">Women’s Health Testing with ARCpoint Labs of Anytown USA</h1>
+            <p style="color: #fff; font-size: 16px; line-height: 1.6; margin: 0 0 24px; opacity: .9">No appointment or physician order needed. Confidential results, returned on your timeline.</p>
+            <a href="#" style="display: inline-block; text-decoration: none; border: 2px solid transparent; background: {{ orange }}; color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 11px 22px; border-radius: 3px; ">View Popular Health Tests</a>
+            <p style="color: #fff; font-size: 13px; font-style: italic; margin: 16px 0 0; opacity: .8">HSA &amp; FSA Approved</p>
+          </div>
+          <div style="height: 280px; overflow: hidden"><img src="./uploads/TestbyFemale.jpg" alt="Group of women outdoors" style="width: 100%; height: 100%; object-fit: cover; object-position: 0% center; transform: scale(1.85); transform-origin: left center; display: block"></div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-bottom: 44px">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 4px">
+        <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">A3</span>
+        <span style="font-size: 14px; font-weight: 700; color: #00254A">Featured tests strip</span>
+        <span style="font-size: 13px; color: #005A96">Dark band, four tiles; orange arrow only, no label.</span>
+      </div>
+      <div style="font-size: 12.5px; color: #46688A; margin: 0 0 12px; line-height: 1.45">Used on: home only.</div>
+
+      <div style="border: 1px solid #C0BDBA; background: #00254A; padding: 44px 40px">
+        <h2 style="color: #fff; font-size: 30px; font-weight: 700; margin: 0 0 32px; text-align: center">Our Featured Tests</h2>
+        <div style="max-width: 940px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 24px">
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+            <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-9.2A3.9 3.9 0 0 1 12 8a3.9 3.9 0 0 1 7 2.8C19 15.6 12 20 12 20Z"></path></svg>
+            <span style="color: #fff; font-size: 15px; font-weight: 500">Exam One</span>
+            <span style="color: #fff; font-size: 14px; opacity: .85">Call for pricing</span>
+            <a href="#" style="color: {{ orange }}; font-size: 22px; line-height: 1; text-decoration: none" aria-label="View test">→</a>
+          </div>
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+            <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"></path><path d="M10 3v10.5a2.8 2.8 0 0 0 4 2.5 2.8 2.8 0 0 0 0-5"></path><path d="M14 3v9"></path></svg>
+            <span style="color: #fff; font-size: 15px; font-weight: 500">Glucose Tolerance Test (1-Hour)</span>
+            <span style="color: #fff; font-size: 14px; opacity: .85">$25.00</span>
+            <a href="#" style="color: {{ orange }}; font-size: 22px; line-height: 1; text-decoration: none" aria-label="View test">→</a>
+          </div>
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+            <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"></rect><path d="M8 12h8"></path><path d="M12 8v8"></path></svg>
+            <span style="color: #fff; font-size: 15px; font-weight: 500">My One Medical Source</span>
+            <span style="color: #fff; font-size: 14px; opacity: .85">$10.00</span>
+            <a href="#" style="color: {{ orange }}; font-size: 22px; line-height: 1; text-decoration: none" aria-label="View test">→</a>
+          </div>
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+            <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3l7 7"></path><path d="M17.5 6.5 8 16v4H4v-4L13.5 6.5"></path></svg>
+            <span style="color: #fff; font-size: 15px; font-weight: 500">Blood Draw for Home Kits</span>
+            <span style="color: #fff; font-size: 14px; opacity: .85">Call for pricing</span>
+            <a href="#" style="color: {{ orange }}; font-size: 22px; line-height: 1; text-decoration: none" aria-label="View test">→</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-bottom: 44px">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 4px">
+        <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">A4</span>
+        <span style="font-size: 14px; font-weight: 700; color: #00254A">Popular tests grid</span>
+        <span style="font-size: 13px; color: #005A96">White ground, icon tiles with prices.</span>
+      </div>
+      <div style="font-size: 12.5px; color: #46688A; margin: 0 0 12px; line-height: 1.45">Used on: 34 pages — every test and category page.</div>
+
+      <div style="border: 1px solid #C0BDBA; background: #fff; padding: 48px 40px">
+        <h3 style="font-size: 32px; font-weight: 700; color: #005A96; margin: 0 0 32px; text-align: center">Popular Tests</h3>
+        <div style="max-width: 940px; margin: 0 auto 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 24px">
+          <div style="border: 1px solid #C0BDBA; padding: 24px 16px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#005A96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"></path><path d="M10 3v10.5a2.8 2.8 0 0 0 4 2.5 2.8 2.8 0 0 0 0-5"></path><path d="M14 3v9"></path></svg>
+            <span style="font-size: 15px; font-weight: 700; color: #005A96">Thyroid Testing</span>
+            <span style="font-size: 15px; font-weight: 700; color: #00254A">$89.00</span>
+          </div>
+          <div style="border: 1px solid #C0BDBA; padding: 24px 16px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#005A96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3 4 5.5 6.6 5.5 9.6A5.5 5.5 0 0 1 12 18a5.5 5.5 0 0 1-5.5-5.4C6.5 9.6 9 7 12 3Z"></path></svg>
+            <span style="font-size: 15px; font-weight: 700; color: #005A96">Hormone Testing</span>
+            <span style="font-size: 15px; font-weight: 700; color: #00254A">$129.00</span>
+          </div>
+          <div style="border: 1px solid #C0BDBA; padding: 24px 16px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#005A96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-9.2A3.9 3.9 0 0 1 12 8a3.9 3.9 0 0 1 7 2.8C19 15.6 12 20 12 20Z"></path></svg>
+            <span style="font-size: 15px; font-weight: 700; color: #005A96">Heart Health</span>
+            <span style="font-size: 15px; font-weight: 700; color: #00254A">$99.00</span>
+          </div>
+          <div style="border: 1px solid #C0BDBA; padding: 24px 16px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#005A96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.5V12l3 2"></path></svg>
+            <span style="font-size: 15px; font-weight: 700; color: #005A96">Diabetes Testing</span>
+            <span style="font-size: 15px; font-weight: 700; color: #00254A">$149.00</span>
+          </div>
+        </div>
+        <div style="text-align: center"><a href="#" style="display: inline-block; text-decoration: none; border: 2px solid transparent; background: {{ orange }}; color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 11px 22px; border-radius: 3px; ">View More</a></div>
+      </div>
+    </div>
+
+    <div style="margin-bottom: 44px">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 4px">
+        <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">A5</span>
+        <span style="font-size: 14px; font-weight: 700; color: #00254A">Specialty cards</span>
+        <span style="font-size: 13px; color: #005A96">Royal title above the photo, per staging.</span>
+      </div>
+      <div style="font-size: 12.5px; color: #46688A; margin: 0 0 12px; line-height: 1.45">Used on: home only.</div>
+
+      <div style="border: 1px solid #C0BDBA; background: #fff; padding: 48px 40px">
+        <h3 style="font-size: 32px; font-weight: 700; color: #005A96; margin: 0 0 32px; text-align: center">Our Specialities</h3>
+        <div style="max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px">
+          <div style="border: 1px solid #C0BDBA; display: flex; flex-direction: column">
+            <div style="padding: 22px 22px 16px"><div style="font-size: 19px; font-weight: 700; color: #005A96; text-align: center">Health Screenings</div></div>
+            <div style="height: 170px"><image-slot id="apl-a5-1" shape="rect" fit="cover" src="./uploads/health-home-img-001.jpg" placeholder="Health Screenings photo"></image-slot></div>
+            <div style="padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 14px; flex: 1">
+              <p style="font-size: 14.5px; line-height: 1.6; margin: 0; flex: 1">Booking annual health screenings with ARCpoint Labs will give you peace of mind and help you make informed decisions about your health. Our experienced healthcare professionals provide high quality diagnostic testing, accurate results, and personalized care.</p>
+              <div style="text-align: center"><a href="#" style="display: inline-block; text-decoration: none; border: 2px solid transparent; background: {{ orange }}; color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 11px 22px; border-radius: 3px">Learn More</a></div>
+            </div>
+          </div>
+          <div style="border: 1px solid #C0BDBA; display: flex; flex-direction: column">
+            <div style="padding: 22px 22px 16px"><div style="font-size: 19px; font-weight: 700; color: #005A96; text-align: center">Drug &amp; Alcohol Testing</div></div>
+            <div style="height: 170px"><image-slot id="apl-a5-2" shape="rect" fit="cover" src="./uploads/drug-acohol-home-img-001.jpg" placeholder="Drug &amp; Alcohol Testing photo"></image-slot></div>
+            <div style="padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 14px; flex: 1">
+              <p style="font-size: 14.5px; line-height: 1.6; margin: 0; flex: 1">We offer reliable and accurate drug and alcohol testing services to help you maintain your health and safety. Comprehensive testing options and expert analysis give you the information you need to make informed decisions.</p>
+              <div style="text-align: center"><a href="#" style="display: inline-block; text-decoration: none; border: 2px solid transparent; background: {{ orange }}; color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 11px 22px; border-radius: 3px">Learn More</a></div>
+            </div>
+          </div>
+          <div style="border: 1px solid #C0BDBA; display: flex; flex-direction: column">
+            <div style="padding: 22px 22px 16px"><div style="font-size: 19px; font-weight: 700; color: #005A96; text-align: center">DNA Testing</div></div>
+            <div style="height: 170px"><image-slot id="apl-a5-3" shape="rect" fit="cover" src="./uploads/dna-home-img-001.jpg" placeholder="DNA Testing photo"></image-slot></div>
+            <div style="padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 14px; flex: 1">
+              <p style="font-size: 14.5px; line-height: 1.6; margin: 0; flex: 1">Establishing legal paternity is often crucial for child support, custody, and other legal matters. Our experienced team follows rigorous laboratory procedures, so results are court admissible, definitive, and conclusive.</p>
+              <div style="text-align: center"><a href="#" style="display: inline-block; text-decoration: none; border: 2px solid transparent; background: {{ orange }}; color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 11px 22px; border-radius: 3px">Learn More</a></div>
+            </div>
+          </div>
+          <div style="border: 1px solid #C0BDBA; display: flex; flex-direction: column">
+            <div style="padding: 22px 22px 16px"><div style="font-size: 19px; font-weight: 700; color: #005A96; text-align: center">Employer Solutions</div></div>
+            <div style="height: 170px"><image-slot id="apl-a5-4" shape="rect" fit="cover" src="./uploads/APL-Home-Employer-Solutions.jpg" placeholder="Employer Solutions photo"></image-slot></div>
+            <div style="padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 14px; flex: 1">
+              <p style="font-size: 14.5px; line-height: 1.6; margin: 0; flex: 1">Accurate, efficient, and confidential employer solutions that keep a workplace safe, compliant, and productive: pre-employment, random, and post-accident testing, background screening, and policy guidance.</p>
+              <div style="text-align: center"><a href="#" style="display: inline-block; text-decoration: none; border: 2px solid transparent; background: {{ orange }}; color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 11px 22px; border-radius: 3px">Learn More</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-bottom: 44px">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 4px">
+        <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">A6</span>
+        <span style="font-size: 14px; font-weight: 700; color: #00254A">How it works / 3 steps</span>
+        <span style="font-size: 13px; color: #005A96">Numbered steps with cutout imagery.</span>
+      </div>
+      <div style="font-size: 12.5px; color: #46688A; margin: 0 0 12px; line-height: 1.45">Used on: 36 pages — test and service pages.</div>
+
+      <div style="border: 1px solid #C0BDBA; background: #00254A; padding: 48px 40px">
+        <h3 style="color: #fff; font-size: 32px; font-weight: 700; margin: 0 0 36px; text-align: center">Wellness in three simple steps</h3>
+        <div style="max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 32px">
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center">
+            <div style="width: 150px; height: 190px">
+              <image-slot id="apl-a6-1" shape="rect" fit="contain" src="https://env-arcpointlabscom-staging.kinsta.cloud/anytown-usa/wp-content/uploads/sites/170/2024/05/DNA-howitworkssection.png" placeholder="Step 1 cutout"></image-slot>
+            </div>
+            <p style="color: #fff; font-size: 15px; line-height: 1.55; margin: 0">Search for tests and schedule an appointment</p>
+          </div>
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center">
+            <div style="width: 150px; height: 190px">
+              <image-slot id="apl-a6-2" shape="rect" fit="contain" src="https://env-arcpointlabscom-staging.kinsta.cloud/anytown-usa/wp-content/uploads/sites/170/2025/09/Qualified-Staff-2025.png" placeholder="Step 2 cutout"></image-slot>
+            </div>
+            <p style="color: #fff; font-size: 15px; line-height: 1.55; margin: 0">Our qualified staff will collect your sample</p>
+          </div>
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center">
+            <div style="width: 150px; height: 190px">
+              <image-slot id="apl-a6-3" shape="rect" fit="contain" src="https://env-arcpointlabscom-staging.kinsta.cloud/anytown-usa/wp-content/uploads/sites/170/2024/04/ResultsImage.png" placeholder="Step 3 cutout"></image-slot>
+            </div>
+            <p style="color: #fff; font-size: 15px; line-height: 1.55; margin: 0">Receive your results quickly and securely</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-bottom: 44px">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 4px">
+        <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">A7</span>
+        <span style="font-size: 14px; font-weight: 700; color: #00254A">FAQ accordion</span>
+        <span style="font-size: 13px; color: #005A96">Dark rows, white question text.</span>
+      </div>
+      <div style="font-size: 12.5px; color: #46688A; margin: 0 0 12px; line-height: 1.45">Used on: 6 pages — home, Dry Eyes, and the occupational/service family.</div>
+
+      <div style="border: 1px solid #C0BDBA; background: #fff; padding: 48px 40px">
+        <h3 style="font-size: 32px; font-weight: 700; color: #005A96; margin: 0 0 28px; text-align: center">Frequently Asked Questions</h3>
+        <div style="max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px">
+          <div style="background: #00254A; padding: 18px 22px; display: flex; align-items: center; justify-content: space-between; gap: 18px">
+            <span style="color: #fff; font-size: 16px; font-weight: 500">What kinds of tests can employers perform?</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M6 9.5 12 15.5 18 9.5"></path></svg>
+          </div>
+          <div style="background: #00254A; padding: 18px 22px; display: flex; align-items: center; justify-content: space-between; gap: 18px">
+            <span style="color: #fff; font-size: 16px; font-weight: 500">How can someone make an appointment?</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M6 9.5 12 15.5 18 9.5"></path></svg>
+          </div>
+          <div style="background: #00254A; padding: 18px 22px; display: flex; align-items: center; justify-content: space-between; gap: 18px">
+            <span style="color: #fff; font-size: 16px; font-weight: 500">Do you offer onsite testing?</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M6 9.5 12 15.5 18 9.5"></path></svg>
+          </div>
+          <div style="background: #00254A; padding: 18px 22px; display: flex; align-items: center; justify-content: space-between; gap: 18px">
+            <span style="color: #fff; font-size: 16px; font-weight: 500">How long do results take to come in?</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M6 9.5 12 15.5 18 9.5"></path></svg>
+          </div>
+          <div style="background: #00254A; padding: 18px 22px; display: flex; align-items: center; justify-content: space-between; gap: 18px">
+            <span style="color: #fff; font-size: 16px; font-weight: 500">Are your tests compliant with government standards?</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M6 9.5 12 15.5 18 9.5"></path></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-bottom: 44px">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 4px">
+        <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">A8</span>
+        <span style="font-size: 14px; font-weight: 700; color: #00254A">Bottom CTA band</span>
+        <span style="font-size: 13px; color: #005A96">Photo left, closing action right.</span>
+      </div>
+      <div style="font-size: 12.5px; color: #46688A; margin: 0 0 12px; line-height: 1.45">Used on: nearly all pages (closing call to action).</div>
+
+      <div style="border: 1px solid #C0BDBA; background: #00254A; padding: 44px 40px">
+        <div style="max-width: 1000px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 32px; align-items: center">
+          <div style="height: 240px"><image-slot id="apl-a8-photo" shape="rect" fit="cover" src="./uploads/APL-Home-Employer-Solutions.jpg" placeholder="Closing CTA photo"></image-slot></div>
+          <div>
+            <h3 style="color: #fff; font-size: 30px; line-height: 1.15; font-weight: 700; margin: 0 0 14px">Our Employer Solutions</h3>
+            <p style="color: #fff; font-size: 16px; line-height: 1.6; margin: 0 0 24px; opacity: .9">We are proud to offer a full suite of employer solutions including drug &amp; alcohol testing, background checks, DOT, supervisor training, mobile testing, and more.</p>
+            <a href="#" style="display: inline-block; text-decoration: none; border: 2px solid transparent; background: {{ orange }}; color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 11px 22px; border-radius: 3px">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-bottom: 60px">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 4px">
+        <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">A9</span>
+        <span style="font-size: 14px; font-weight: 700; color: #00254A">Site footer</span>
+        <span style="font-size: 13px; color: #005A96">Phone, address, socials, three orange headings.</span>
+      </div>
+      <div style="font-size: 12.5px; color: #46688A; margin: 0 0 12px; line-height: 1.45">Used on: all 48 pages (site chrome).</div>
+
+      <div style="border: 1px solid #C0BDBA; background: #00254A; padding: 44px 40px">
+        <div style="max-width: 1000px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 36px">
+          <div style="display: flex; flex-direction: column; gap: 16px">
+            <div style="color: #fff; font-size: 13.5px; line-height: 1.8; opacity: .95">(864) 271-3210<br><span style="font-style: italic">101 N Main St Ste 789 Greenville, SC 29690</span></div>
+            <div style="display: flex; flex-wrap: wrap; gap: 9px">
+              <span style="width: 30px; height: 30px; border: 1px solid rgba(255,255,255,.5); border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 8h2V5h-2.2A3.8 3.8 0 0 0 10 8.8V11H8v3h2v6h3v-6h2.3l.7-3H13V9c0-.6.4-1 1-1Z"></path></svg></span>
+              <span style="width: 30px; height: 30px; border: 1px solid rgba(255,255,255,.5); border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="4"></rect><circle cx="12" cy="12" r="3.2"></circle></svg></span>
+              <span style="width: 30px; height: 30px; border: 1px solid rgba(255,255,255,.5); border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10v9"></path><circle cx="7" cy="6.5" r="1.2"></circle><path d="M12 19v-5a3 3 0 0 1 6 0v5"></path><path d="M12 10v9"></path></svg></span>
+              <span style="width: 30px; height: 30px; border: 1px solid rgba(255,255,255,.5); border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12"></path><path d="M18 6L6 18"></path></svg></span>
+              <span style="width: 30px; height: 30px; border: 1px solid rgba(255,255,255,.5); border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="6.5" width="17" height="11" rx="3"></rect><path d="M11 10l4 2-4 2v-4Z"></path></svg></span>
+            </div>
+          </div>
+          <div>
+            <div style="color: {{ orange }}; font-size: 14px; font-weight: 700; letter-spacing: .05em; margin-bottom: 14px">Operational Times</div>
+            <div style="color: #fff; font-size: 13px; line-height: 1.85; opacity: .9; display: grid; grid-template-columns: auto auto; gap: 0 14px"><span>Monday</span><span>10:00 AM – 04:00 PM</span><span>Tuesday</span><span>10:00 AM – 04:00 PM</span><span>Wednesday</span><span>10:00 AM – 04:00 PM</span><span>Thursday</span><span>10:00 AM – 04:00 PM</span><span>Friday</span><span>10:00 AM – 04:00 PM</span><span>Saturday</span><span>08:00 AM – 08:00 PM</span><span>Sunday</span><span>By Appointment Only</span></div>
+          </div>
+          <div>
+            <div style="color: {{ orange }}; font-size: 14px; font-weight: 700; letter-spacing: .05em; margin-bottom: 14px">Quick Links</div>
+            <div style="display: flex; flex-direction: column; gap: 8px; font-size: 13.5px">
+              <a href="#" style="color: #fff; text-decoration: none">About Us</a>
+              <a href="#" style="color: #fff; text-decoration: none">View Blog</a>
+              <a href="#" style="color: #fff; text-decoration: none">View Webinars</a>
+              <a href="#" style="color: #fff; text-decoration: none">Frequently Asked Questions</a>
+              <a href="#" style="color: #fff; text-decoration: none">Contact Us</a>
+              <a href="#" style="color: #fff; text-decoration: none">Sitemap</a>
+              <a href="#" style="color: #fff; text-decoration: none">Careers</a>
+            </div>
+          </div>
+          <div>
+            <div style="color: {{ orange }}; font-size: 14px; font-weight: 700; letter-spacing: .05em; margin-bottom: 14px">Company</div>
+            <div style="display: flex; flex-direction: column; gap: 8px; font-size: 13.5px">
+              <a href="#" style="color: #fff; text-decoration: none">Awards &amp; Accolades</a>
+              <a href="#" style="color: #fff; text-decoration: none">Credentials &amp; Partners</a>
+              <a href="#" style="color: #fff; text-decoration: none">Become a Franchise Owner</a>
+              <a href="#" style="color: #fff; text-decoration: none">Privacy Policy</a>
+            </div>
+          </div>
+        </div>
+        <div style="max-width: 1000px; margin: 32px auto 0; border-top: 1px solid rgba(255,255,255,.25); padding-top: 18px; text-align: center; color: #fff; font-size: 12.5px; opacity: .8">©2026 All Rights Reserved.</div>
+      </div>
+    </div>
+
+    <div style="margin-bottom: 44px">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 4px">
+        <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">A10</span>
+        <span style="font-size: 14px; font-weight: 700; color: #00254A">Home hero slider</span>
+        <span style="font-size: 13px; color: #005A96">Headline on the dark band, photo contained beside it.</span>
+      </div>
+      <div style="font-size: 12.5px; color: #46688A; margin: 0 0 12px; line-height: 1.45">Used on: home only.</div>
+
+      <div style="border: 1px solid #C0BDBA; background: #00254A; padding: 40px 40px 30px; position: relative">
+        <div style="max-width: 1000px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px; align-items: center">
+          <div>
+            <h1 style="color: #fff; font-size: 44px; line-height: 1.08; font-weight: 700; margin: 0 0 26px; letter-spacing: -.01em">Employer Solutions &amp; Wellness Testing, Simplified</h1>
+            <span style="display: inline-block; border: 2px solid transparent; background: {{ orange }}; color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 12px 24px; border-radius: 3px">Schedule A Test</span>
+            <p style="color: #fff; font-size: 13px; font-style: italic; margin: 16px 0 0; opacity: .85">HSA &amp; FSA Approved</p>
+          </div>
+          <div style="height: 300px"><image-slot id="apl-a10-hero" shape="rect" fit="cover" src="./assets/home-hero.jpg" placeholder="Home hero photo"></image-slot></div>
+        </div>
+        <div style="display: flex; align-items: center; justify-content: center; gap: 9px; margin-top: 26px">
+          <span style="width: 9px; height: 9px; border-radius: 50%; background: #fff"></span>
+          <span style="width: 9px; height: 9px; border-radius: 50%; background: rgba(255,255,255,.4)"></span>
+          <span style="width: 9px; height: 9px; border-radius: 50%; background: rgba(255,255,255,.4)"></span>
+        </div>
+        <span style="position: absolute; left: 14px; top: 50%; color: rgba(255,255,255,.65); font-size: 30px; line-height: 1">‹</span>
+        <span style="position: absolute; right: 14px; top: 50%; color: rgba(255,255,255,.65); font-size: 30px; line-height: 1">›</span>
+      </div>
+    </div>
+
+    <div style="margin-bottom: 60px">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 4px">
+        <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">A11</span>
+        <span style="font-size: 14px; font-weight: 700; color: #00254A">Location / map card</span>
+        <span style="font-size: 13px; color: #005A96">White card, royal heading, contact rows.</span>
+      </div>
+      <div style="font-size: 12.5px; color: #46688A; margin: 0 0 12px; line-height: 1.45">Used on: home only (location info block).</div>
+
+      <div style="border: 1px solid #C0BDBA; background: #fff; padding: 44px 32px">
+        <div style="max-width: 900px; margin: 0 auto; border: 1px solid #C0BDBA; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr))">
+          <div style="padding: 30px 28px; display: flex; flex-direction: column; gap: 16px">
+            <div style="font-size: 24px; font-weight: 700; color: #005A96; line-height: 1.2">Visit ARCpoint Labs of Anytown USA</div>
+            <div>
+              <div style="font-size: 14px; font-weight: 700; color: #00254A; margin-bottom: 4px">Cities We Serve</div>
+              <div style="font-size: 15px; color: #00254A">Greenville, SC · Downtown Greenville, SC</div>
+            </div>
+            <div style="display: flex; align-items: center; gap: 11px; font-size: 15px; color: #00254A">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="#005A96" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M6 3h4l2 4-2.5 1.5a10 10 0 0 0 5 5L16 11l4 2v4a2 2 0 0 1-2.2 2A15 15 0 0 1 4 5.2A2 2 0 0 1 6 3Z"></path></svg>
+              (864) 271-3210
+            </div>
+            <div style="display: flex; align-items: flex-start; gap: 11px; font-size: 15px; color: #00254A; line-height: 1.5">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="#005A96" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Z"></path><circle cx="12" cy="10" r="2.3"></circle></svg>
+              101 N Main St Ste 789 Greenville, SC 29690
+            </div>
+          </div>
+          <div style="min-height: 240px; border-left: 1px solid #C0BDBA"><image-slot id="apl-a11-map" shape="rect" fit="cover" src="./uploads/Screenshot 2026-09-03 at 8.07.48 PM.png" placeholder="Embedded map"></image-slot></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= INTERACTION STATES ================= -->
+    <div style="margin: 0 0 26px; break-after: avoid; border-bottom: 2px solid #005A96; padding-bottom: 10px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px">
+      <span style="font-size: 24px; font-weight: 900; color: #00254A; letter-spacing: -.01em">Interaction states</span>
+      <span style="font-size: 14px; color: #46688A; line-height: 1.4">Reference renders, no approval needed.</span>
+    </div>
+
+    <div style="margin-bottom: 44px">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 4px">
+        <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">S1</span>
+        <span style="font-size: 14px; font-weight: 700; color: #00254A">Nav dropdown (open)</span>
+        <span style="font-size: 13px; color: #005A96">One category open below the nav band.</span>
+      </div>
+      <div style="margin-bottom: 12px"></div>
+
+      <div style="border: 1px solid #C0BDBA; background: #fff">
+        <div style="background: #005A96; padding: 16px 22px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 30px; font-size: 14.5px; font-weight: 500">
+          <span style="color: #fff; border-bottom: 2px solid #fff; padding-bottom: 3px">Health &amp; Wellness</span>
+          <a href="#" style="color: #fff; text-decoration: none">Drug &amp; Alcohol</a>
+          <a href="#" style="color: #fff; text-decoration: none">Paternity &amp; DNA</a>
+          <a href="#" style="color: #fff; text-decoration: none">STD</a>
+          <a href="#" style="color: #fff; text-decoration: none">Dry Eyes</a>
+        </div>
+        <div style="background: #00254A; padding: 26px 30px; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 26px">
+          <div>
+            <div style="color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; opacity: .75; margin-bottom: 12px">Preventative Care</div>
+            <div style="display: flex; flex-direction: column">
+              <span style="color: #fff; font-size: 14.5px; padding: 9px 12px; background: #005A96">Annual Health Screenings</span>
+              <span style="color: #fff; font-size: 14.5px; padding: 9px 12px">Heart Health</span>
+              <span style="color: #fff; font-size: 14.5px; padding: 9px 12px">Thyroid Testing</span>
+              <span style="color: #fff; font-size: 14.5px; padding: 9px 12px">Diabetes Testing</span>
+            </div>
+          </div>
+          <div>
+            <div style="color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; opacity: .75; margin-bottom: 12px">Ailments</div>
+            <div style="display: flex; flex-direction: column">
+              <span style="color: #fff; font-size: 14.5px; padding: 9px 12px">Feeling Fatigued</span>
+              <span style="color: #fff; font-size: 14.5px; padding: 9px 12px">Feeling Sick</span>
+              <span style="color: #fff; font-size: 14.5px; padding: 9px 12px">STD concerns?</span>
+              <span style="color: #fff; font-size: 14.5px; padding: 9px 12px">Weight loss journey?</span>
+            </div>
+          </div>
+          <div>
+            <div style="color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; opacity: .75; margin-bottom: 12px">Test By Gender</div>
+            <div style="display: flex; flex-direction: column">
+              <span style="color: #fff; font-size: 14.5px; padding: 9px 12px">Male</span>
+              <span style="color: #fff; font-size: 14.5px; padding: 9px 12px">Female</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-bottom: 44px">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 4px">
+        <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">S2</span>
+        <span style="font-size: 14px; font-weight: 700; color: #00254A">Mobile nav (open)</span>
+        <span style="font-size: 13px; color: #005A96">Full dark overlay at phone width.</span>
+      </div>
+      <div style="margin-bottom: 12px"></div>
+
+      <div style="border: 1px solid #C0BDBA; background: #fff; padding: 40px 32px; display: flex; justify-content: center">
+        <div style="width: 390px; max-width: 100%; background: #00254A; padding: 22px 22px 28px; display: flex; flex-direction: column; gap: 22px; min-height: 470px">
+          <div style="display: flex; align-items: center; justify-content: space-between">
+            <span style="color: #fff; font-size: 15px; font-weight: 700; letter-spacing: -.01em">arcpoint labs</span>
+            <span style="color: #fff; font-size: 24px; line-height: 1">×</span>
+          </div>
+          <div style="display: flex; flex-direction: column; flex: 1">
+            <span style="color: #fff; font-size: 17px; padding: 15px 0; border-bottom: 1px solid rgba(255,255,255,.2)">Health &amp; Wellness</span>
+            <span style="color: #fff; font-size: 17px; padding: 15px 0; border-bottom: 1px solid rgba(255,255,255,.2)">Drug &amp; Alcohol</span>
+            <span style="color: #fff; font-size: 17px; padding: 15px 0; border-bottom: 1px solid rgba(255,255,255,.2)">Paternity &amp; DNA</span>
+            <span style="color: #fff; font-size: 17px; padding: 15px 0; border-bottom: 1px solid rgba(255,255,255,.2)">STD</span>
+            <span style="color: #fff; font-size: 17px; padding: 15px 0; border-bottom: 1px solid rgba(255,255,255,.2)">Dry Eyes</span>
+            <span style="color: #fff; font-size: 17px; padding: 15px 0; border-bottom: 1px solid rgba(255,255,255,.2)">Occupational Health</span>
+            <span style="color: #fff; font-size: 17px; padding: 15px 0">Employer Solutions</span>
+          </div>
+          <span style="display: inline-block; border: 2px solid transparent; background: {{ orange }}; color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 12px 24px; border-radius: 3px; text-align: center; padding: 15px 20px; font-size: 14px">View All Tests</span>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-bottom: 44px">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 4px">
+        <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">S3</span>
+        <span style="font-size: 14px; font-weight: 700; color: #00254A">FAQ accordion (expanded)</span>
+        <span style="font-size: 13px; color: #005A96">One row open, body on a royal panel.</span>
+      </div>
+      <div style="margin-bottom: 12px"></div>
+
+      <div style="border: 1px solid #C0BDBA; background: #fff; padding: 40px 32px">
+        <div style="max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px">
+          <div>
+            <div style="background: #00254A; padding: 18px 22px; display: flex; align-items: center; justify-content: space-between; gap: 18px">
+              <span style="color: #fff; font-size: 16px; font-weight: 700">Do you offer onsite testing?</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M6 14.5 12 8.5 18 14.5"></path></svg>
+            </div>
+            <div style="background: #005A96; padding: 20px 22px">
+              <p style="color: #fff; font-size: 15px; line-height: 1.7; margin: 0">Yes. Any of our tests can be conducted in our facility or on site at yours. Our offerings can be tailored to your company’s specific needs.</p>
+            </div>
+          </div>
+          <div style="background: #00254A; padding: 18px 22px; display: flex; align-items: center; justify-content: space-between; gap: 18px">
+            <span style="color: #fff; font-size: 16px; font-weight: 500">How long do results take to come in?</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M6 9.5 12 15.5 18 9.5"></path></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-bottom: 44px">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 4px">
+        <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">S4</span>
+        <span style="font-size: 14px; font-weight: 700; color: #00254A">Pagination</span>
+        <span style="font-size: 13px; color: #005A96">Current page as a solid dark square.</span>
+      </div>
+      <div style="font-size: 12.5px; color: #46688A; margin: 0 0 12px; line-height: 1.45">Used by the blog grid and the tests index.</div>
+
+      <div style="border: 1px solid #C0BDBA; background: #fff; padding: 40px 32px">
+        <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px">
+          <span style="color: #005A96; font-size: 20px; line-height: 1; padding: 0 8px">‹</span>
+          <span style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; background: #00254A; color: #fff; font-size: 15px; font-weight: 700">1</span>
+          <span style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; color: #005A96; font-size: 15px; font-weight: 700">2</span>
+          <span style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; color: #005A96; font-size: 15px; font-weight: 700">3</span>
+          <span style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; color: #005A96; font-size: 15px; font-weight: 700">4</span>
+          <span style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; color: #005A96; font-size: 15px; font-weight: 700">5</span>
+          <span style="color: #005A96; font-size: 20px; line-height: 1; padding: 0 8px">›</span>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-bottom: 60px">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 4px">
+        <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">S5</span>
+        <span style="font-size: 14px; font-weight: 700; color: #00254A">Search bar + result row</span>
+        <span style="font-size: 13px; color: #005A96">Tests search and one result.</span>
+      </div>
+      <div style="margin-bottom: 12px"></div>
+
+      <div style="border: 1px solid #C0BDBA; background: #fff; padding: 40px 32px">
+        <div style="max-width: 620px; margin: 0 auto">
+          <div style="display: flex; align-items: center; gap: 12px; border: 1px solid #C0BDBA; border-radius: 3px; padding: 14px 18px">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#005A96" stroke-width="2" stroke-linecap="round" style="flex: none"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4 4"></path></svg>
+            <span style="font-size: 15px; color: #00254A">thyroid</span>
+          </div>
+          <div style="border: 1px solid #C0BDBA; border-top: none; padding: 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 18px">
+            <span style="font-size: 16px; font-weight: 700; color: #005A96">Thyroid Panel (TSH, T3, T4)</span>
+            <span style="display: flex; align-items: center; gap: 16px">
+              <span style="font-size: 16px; font-weight: 700; color: #00254A">$89.00</span>
+              <span style="color: {{ orange }}; font-size: 22px; line-height: 1">→</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= PART B ================= -->
+    <div style="margin: 0 0 26px; border-bottom: 2px solid #005A96; padding-bottom: 10px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px">
+      <span style="font-size: 24px; font-weight: 900; color: #00254A; letter-spacing: -.01em">Part B — Proposed blocks</span>
+      <span style="font-size: 14px; color: #46688A; line-height: 1.4">New definitions for approval.</span>
+    </div>
+
+    <!-- 01 ANCHOR NAV -->
+    <div style="margin-bottom: 52px">
+      <sc-if value="{{ showCaptions }}" hint-placeholder-val="{{ true }}">
+        <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 12px">
+          <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">01</span>
+          <span style="font-size: 14px; font-weight: 700; color: #00254A">In-page anchor nav</span>
+          <span style="font-size: 13px; color: #005A96">Secondary buttons only — orange is reserved for actions.</span>
+        </div>
+        <div style="font-size: 12.5px; color: #46688A; margin: -6px 0 12px; line-height: 1.45">Used on: Dry Eyes today. Use case: any long page needing in-page navigation.</div>
+      </sc-if>
+      <div style="border: 1px solid #C0BDBA; background: #fff; padding: 36px 32px">
+        <div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: center">
+          <a href="#providers" style="display: inline-block; text-decoration: none; border: 2px solid #005A96; color: #005A96; background: transparent; font-size: 14px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 13px 30px; border-radius: 3px" style-hover="background: #005A96; color: #fff">For Providers</a>
+          <a href="#how" style="display: inline-block; text-decoration: none; border: 2px solid #005A96; color: #005A96; background: transparent; font-size: 14px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 13px 30px; border-radius: 3px" style-hover="background: #005A96; color: #fff">How It Works</a>
+          <a href="#faqs" style="display: inline-block; text-decoration: none; border: 2px solid #005A96; color: #005A96; background: transparent; font-size: 14px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 13px 30px; border-radius: 3px" style-hover="background: #005A96; color: #fff">FAQs</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 02 TESTIMONIAL -->
+    <div style="margin-bottom: 52px">
+      <sc-if value="{{ showCaptions }}" hint-placeholder-val="{{ true }}">
+        <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 12px">
+          <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">02</span>
+          <span style="font-size: 14px; font-weight: 700; color: #00254A">Testimonial</span>
+          <span style="font-size: 13px; color: #005A96">Royal blue band, no portrait photo.</span>
+        </div>
+        <div style="font-size: 12.5px; color: #46688A; margin: -6px 0 12px; line-height: 1.45">Used on: Dry Eyes today. Use case: social proof on any product or service page.</div>
+      </sc-if>
+      <div style="border: 1px solid #C0BDBA; background: #005A96; padding: 64px 40px">
+        <div style="max-width: 800px; margin: 0 auto; text-align: center">
+          <div style="width: 34px; height: 3px; background: #fff; opacity: .5; margin: 0 auto 28px"></div>
+          <p style="color: #fff; font-size: 30px; line-height: 1.4; font-weight: 500; margin: 0; text-wrap: pretty">“I was in and out in under twenty minutes and had my results the next morning. No referral, no waiting room, no guessing. It is the easiest my family has ever handled testing.”</p>
+          <p style="color: #fff; font-size: 16px; font-weight: 400; margin: 26px 0 0; letter-spacing: .02em; opacity: .92">Customer name &nbsp;·&nbsp; City, ST</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 03 ICON TIPS GRID -->
+    <div style="margin-bottom: 52px">
+      <sc-if value="{{ showCaptions }}" hint-placeholder-val="{{ true }}">
+        <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 12px">
+          <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">03</span>
+          <span style="font-size: 14px; font-weight: 700; color: #00254A">Icon tips grid</span>
+          <span style="font-size: 13px; color: #005A96">Royal line icons on white, 2 × 3.</span>
+        </div>
+        <div style="font-size: 12.5px; color: #46688A; margin: -6px 0 12px; line-height: 1.45">Used on: Dry Eyes today. Use case: instructional content (prep steps, how-to).</div>
+      </sc-if>
+      <div style="border: 1px solid #C0BDBA; background: #fff; padding: 56px 40px">
+        <h3 style="font-size: 36px; font-weight: 700; color: #005A96; margin: 0 0 40px; text-align: center; letter-spacing: -.005em">Tips for Success</h3>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 40px 32px; max-width: 940px; margin: 0 auto">
+          <div style="display: flex; gap: 18px; align-items: flex-start">
+            <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#005A96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><path d="M12 3c3 4 5.5 6.6 5.5 9.6A5.5 5.5 0 0 1 12 18a5.5 5.5 0 0 1-5.5-5.4C6.5 9.6 9 7 12 3Z"></path></svg>
+            <div>
+              <div style="font-size: 17px; font-weight: 700; margin-bottom: 6px">Eat and hydrate first</div>
+              <p style="font-size: 15px; line-height: 1.6; margin: 0; color: #00254A">A full glass of water makes the draw faster and easier on you.</p>
+            </div>
+          </div>
+          <div style="display: flex; gap: 18px; align-items: flex-start">
+            <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#005A96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.5V12l3 2"></path></svg>
+            <div>
+              <div style="font-size: 17px; font-weight: 700; margin-bottom: 6px">Allow two hours</div>
+              <p style="font-size: 15px; line-height: 1.6; margin: 0; color: #00254A">Processing takes about two hours once the sample is drawn.</p>
+            </div>
+          </div>
+          <div style="display: flex; gap: 18px; align-items: flex-start">
+            <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#005A96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><path d="M8 3h8l-1 4H9L8 3Z"></path><path d="M9 7h6v12a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2V7Z"></path><path d="M9 13h6"></path></svg>
+            <div>
+              <div style="font-size: 17px; font-weight: 700; margin-bottom: 6px">Bring a cooler in summer</div>
+              <p style="font-size: 15px; line-height: 1.6; margin: 0; color: #00254A">An ice pack keeps your vials stable on the trip home.</p>
+            </div>
+          </div>
+          <div style="display: flex; gap: 18px; align-items: flex-start">
+            <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#005A96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><path d="M12 3v18"></path><path d="M5 7l14 10"></path><path d="M19 7 5 17"></path><path d="M9.5 4.5 12 7l2.5-2.5"></path><path d="M9.5 19.5 12 17l2.5 2.5"></path></svg>
+            <div>
+              <div style="font-size: 17px; font-weight: 700; margin-bottom: 6px">Refrigerate one, freeze the rest</div>
+              <p style="font-size: 15px; line-height: 1.6; margin: 0; color: #00254A">Keep the vial in use cold and store the others frozen.</p>
+            </div>
+          </div>
+          <div style="display: flex; gap: 18px; align-items: flex-start">
+            <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#005A96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><rect x="4" y="4" width="16" height="16" rx="2"></rect><path d="M8 4v16"></path><path d="M12 9h5"></path><path d="M12 13h5"></path></svg>
+            <div>
+              <div style="font-size: 17px; font-weight: 700; margin-bottom: 6px">Bring your order form</div>
+              <p style="font-size: 15px; line-height: 1.6; margin: 0; color: #00254A">No physician order is needed for most panels, but bring one if you have it.</p>
+            </div>
+          </div>
+          <div style="display: flex; gap: 18px; align-items: flex-start">
+            <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#005A96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><path d="M6 3h4l2 4-2.5 1.5a10 10 0 0 0 5 5L16 11l4 2v4a2 2 0 0 1-2.2 2A15 15 0 0 1 4 5.2A2 2 0 0 1 6 3Z"></path></svg>
+            <div>
+              <div style="font-size: 17px; font-weight: 700; margin-bottom: 6px">Call with questions</div>
+              <p style="font-size: 15px; line-height: 1.6; margin: 0; color: #00254A">Our staff can walk you through storage and refills any time.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 04 PRODUCT GRID -->
+    <div style="margin-bottom: 52px">
+      <sc-if value="{{ showCaptions }}" hint-placeholder-val="{{ true }}">
+        <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 12px">
+          <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">04</span>
+          <span style="font-size: 14px; font-weight: 700; color: #00254A">Product grid (WooCommerce)</span>
+          <span style="font-size: 13px; color: #005A96">Restyled shop grid — structure unchanged.</span>
+        </div>
+        <div style="font-size: 12.5px; color: #46688A; margin: -6px 0 12px; line-height: 1.45">Used on: Dry Eyes today. Use case: any page selling products through the shop.</div>
+      </sc-if>
+      <div style="border: 1px solid #C0BDBA; background: #fff; padding: 56px 40px">
+        <h3 style="font-size: 36px; font-weight: 700; color: #00254A; margin: 0 0 40px; text-align: center; letter-spacing: -.005em">Products Available</h3>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 28px; max-width: 980px; margin: 0 auto">
+          <div style="border: 1px solid #C0BDBA; display: flex; flex-direction: column">
+            <div style="height: 200px; border-bottom: 1px solid #C0BDBA">
+              <div style="width: 100%; height: 100%; background: #00254A; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px">
+                <img src="./uploads/YourTears-LogoWhite.png" alt="YourTears by AseptiKits" style="width: 60%; max-width: 180px; height: auto; display: block">
+                <span style="font-size: 12px; letter-spacing: .06em; text-transform: uppercase; font-weight: 700; color: #fff; opacity: .75">Product photo pending</span>
+              </div>
+            </div>
+            <div style="padding: 22px 22px 24px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+              <div style="font-size: 19px; font-weight: 700; color: #005A96">Serum Tears 60mL</div>
+              <div style="font-size: 22px; font-weight: 700; color: #00254A">Call for pricing</div>
+              <button style="margin-top: 12px; width: 100%; border: 2px solid transparent; background: {{ orange }}; color: #fff; font-size: 14px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 13px 20px; border-radius: 3px; cursor: pointer; font-family: inherit" style-hover="background: #d9740f">Add to Cart</button>
+            </div>
+          </div>
+          <div style="border: 1px solid #C0BDBA; display: flex; flex-direction: column">
+            <div style="height: 200px; border-bottom: 1px solid #C0BDBA">
+              <div style="width: 100%; height: 100%; background: #00254A; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px">
+                <img src="./uploads/YourTears-LogoWhite.png" alt="YourTears by AseptiKits" style="width: 60%; max-width: 180px; height: auto; display: block">
+                <span style="font-size: 12px; letter-spacing: .06em; text-transform: uppercase; font-weight: 700; color: #fff; opacity: .75">Product photo pending</span>
+              </div>
+            </div>
+            <div style="padding: 22px 22px 24px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+              <div style="font-size: 19px; font-weight: 700; color: #005A96">Serum Tears 40mL</div>
+              <div style="font-size: 22px; font-weight: 700; color: #00254A">$287.00</div>
+              <button style="margin-top: 12px; width: 100%; border: 2px solid transparent; background: {{ orange }}; color: #fff; font-size: 14px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 13px 20px; border-radius: 3px; cursor: pointer; font-family: inherit" style-hover="background: #d9740f">Add to Cart</button>
+            </div>
+          </div>
+          <div style="border: 1px solid #C0BDBA; display: flex; flex-direction: column">
+            <div style="height: 200px; border-bottom: 1px solid #C0BDBA">
+              <div style="width: 100%; height: 100%; background: #00254A; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px">
+                <img src="./uploads/YourTears-LogoWhite.png" alt="YourTears by AseptiKits" style="width: 60%; max-width: 180px; height: auto; display: block">
+                <span style="font-size: 12px; letter-spacing: .06em; text-transform: uppercase; font-weight: 700; color: #fff; opacity: .75">Product photo pending</span>
+              </div>
+            </div>
+            <div style="padding: 22px 22px 24px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+              <div style="font-size: 19px; font-weight: 700; color: #005A96">Serum Tears 20mL</div>
+              <div style="font-size: 22px; font-weight: 700; color: #00254A">$198.00</div>
+              <button style="margin-top: 12px; width: 100%; border: 2px solid transparent; background: {{ orange }}; color: #fff; font-size: 14px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 13px 20px; border-radius: 3px; cursor: pointer; font-family: inherit" style-hover="background: #d9740f">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 05 LONG-FORM ARTICLE -->
+    <div style="margin-bottom: 52px">
+      <sc-if value="{{ showCaptions }}" hint-placeholder-val="{{ true }}">
+        <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 12px">
+          <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">05</span>
+          <span style="font-size: 14px; font-weight: 700; color: #00254A">Long-form article section</span>
+          <span style="font-size: 13px; color: #005A96">(matches the approved brand mockup — shown for completeness, no approval needed)</span>
+        </div>
+        <div style="font-size: 12.5px; color: #46688A; margin: -6px 0 12px; line-height: 1.45">Used on: 9 pages — SEO and educational content.</div>
+      </sc-if>
+      <div style="border: 1px solid #C0BDBA; background: #fff; padding: 56px 40px">
+        <div style="max-width: 760px; margin: 0 auto">
+          <h2 style="font-size: 36px; line-height: 1.15; font-weight: 700; color: #005A96; text-transform: uppercase; letter-spacing: .01em; margin: 0 0 28px">Women’s health testing with ARCpoint Labs</h2>
+          <p style="font-size: 16px; line-height: 1.75; margin: 0 0 20px; text-wrap: pretty">From hormone testing to fertility, cardiovascular, and comprehensive health screenings, ARCpoint Labs gives women direct access to the testing that supports informed health decisions at every life stage. Results are returned to you confidentially, accurately, and on your timeline, without the friction of a referral.</p>
+          <p style="font-size: 16px; line-height: 1.75; margin: 0 0 24px; text-wrap: pretty">Schedule our Women’s Health Panel today and gain valuable insights into your well-being. With no appointment or physician order needed, this panel includes the tests commonly ordered during a checkup or annual exam, so you can stay ahead of changes rather than react to them.</p>
+          <ul style="font-size: 16px; line-height: 1.75; margin: 0 0 24px; padding-left: 22px; display: flex; flex-direction: column; gap: 8px">
+            <li>Hormone and thyroid panels, including perimenopause markers</li>
+            <li>Fertility and reproductive health testing</li>
+            <li>Cardiovascular and metabolic screening</li>
+            <li>Vitamin, iron, and nutrient deficiency testing</li>
+            <li>Comprehensive annual wellness panels</li>
+          </ul>
+          <p style="font-size: 16px; line-height: 1.75; margin: 0">Not sure which panel fits? <a href="#contact" style="color: #005A96; font-weight: 700; text-decoration: underline; text-underline-offset: 3px" style-hover="color: #00254A">Contact Us Today</a></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 06 DOWNLOAD BUTTON -->
+    <div style="margin-bottom: 52px">
+      <sc-if value="{{ showCaptions }}" hint-placeholder-val="{{ true }}">
+        <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 12px">
+          <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">06</span>
+          <span style="font-size: 14px; font-weight: 700; color: #00254A">Download button</span>
+          <span style="font-size: 13px; color: #005A96">Secondary treatment — a document, not an action.</span>
+        </div>
+        <div style="font-size: 12.5px; color: #46688A; margin: -6px 0 12px; line-height: 1.45">Used on: Dry Eyes today. Use case: any page offering a PDF handout.</div>
+      </sc-if>
+      <div style="border: 1px solid #C0BDBA; background: #fff; padding: 44px 32px">
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 18px">
+          <p style="font-size: 16px; line-height: 1.7; margin: 0; text-align: center; max-width: 56ch">For additional FAQs, or to download our patient handout, use the button below.</p>
+          <a href="#download" style="display: inline-flex; align-items: center; gap: 11px; text-decoration: none; border: 2px solid #005A96; color: #005A96; background: transparent; font-size: 14px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 13px 26px; border-radius: 3px" style-hover="background: #005A96; color: #fff">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M12 4v10"></path><path d="M7.5 10 12 14.5 16.5 10"></path><path d="M5 19h14"></path></svg>
+            Download Patient FAQ (PDF)
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 07 PHONE GHOST BUTTON ON DARK -->
+    <div style="margin-bottom: 52px">
+      <sc-if value="{{ showCaptions }}" hint-placeholder-val="{{ true }}">
+        <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 12px">
+          <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">07</span>
+          <span style="font-size: 14px; font-weight: 700; color: #00254A">Phone ghost button on dark</span>
+          <span style="font-size: 13px; color: #005A96">One orange action per band; the phone number stays ghost.</span>
+        </div>
+        <div style="font-size: 12.5px; color: #46688A; margin: -6px 0 12px; line-height: 1.45">Used on: 9 pages — all employer/service pages (DOT, occupational health, on-site testing).</div>
+      </sc-if>
+      <div style="border: 1px solid #C0BDBA; background: #00254A; padding: 52px 40px">
+        <div style="max-width: 900px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 20px 32px; text-align: center">
+          <p style="color: #fff; font-size: 22px; font-weight: 700; margin: 0; flex: 1 1 260px; text-align: left; min-width: 240px">Ready when you are.<br><span style="font-weight: 400; font-size: 16px; opacity: .85">Walk in or book a time that suits you.</span></p>
+          <div style="display: flex; flex-wrap: wrap; gap: 16px">
+            <a href="tel:8642713210" style="display: inline-flex; align-items: center; gap: 10px; text-decoration: none; border: 2px solid #fff; color: #fff; background: transparent; font-size: 14px; font-weight: 700; letter-spacing: .06em; padding: 13px 26px; border-radius: 3px" style-hover="background: #fff; color: #00254A">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M6 3h4l2 4-2.5 1.5a10 10 0 0 0 5 5L16 11l4 2v4a2 2 0 0 1-2.2 2A15 15 0 0 1 4 5.2A2 2 0 0 1 6 3Z"></path></svg>
+              (864) 271-3210
+            </a>
+            <a href="#schedule" style="display: inline-block; text-decoration: none; border: 2px solid transparent; background: {{ orange }}; color: #fff; font-size: 14px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 13px 28px; border-radius: 3px" style-hover="background: #d9740f">Schedule A Test</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 08 CATEGORY HERO BAND (MOBILE) -->
+    <div style="margin-bottom: 52px">
+      <sc-if value="{{ showCaptions }}" hint-placeholder-val="{{ true }}">
+        <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 12px">
+          <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">08</span>
+          <span style="font-size: 14px; font-weight: 700; color: #00254A">Category hero band (mobile pattern)</span>
+          <span style="font-size: 13px; color: #005A96">(band color and treatment per the approved brand mockup — shown for completeness, no approval needed)</span>
+        </div>
+        <div style="font-size: 12.5px; color: #46688A; margin: -6px 0 12px; line-height: 1.45">Used on: mobile pattern for all 47 interior heroes.</div>
+      </sc-if>
+      <div style="border: 1px solid #C0BDBA; background: #fff; padding: 44px 32px; display: flex; justify-content: center">
+        <div style="width: 390px; max-width: 100%; border: 1px solid #C0BDBA">
+          <div style="height: 220px; border-bottom: 4px solid #00254A; overflow: hidden">
+            <img src="./uploads/header.jpg" alt="Close up of an eye" style="width: 100%; height: 100%; object-fit: cover; object-position: 100% center; transform: scale(1.4); transform-origin: right center; display: block">
+          </div>
+          <div style="background: #00254A; padding: 28px 24px 32px">
+            <h1 style="color: #fff; font-size: 32px; line-height: 1.15; font-weight: 700; margin: 0 0 14px; letter-spacing: -.005em">Dry eye solutions in Anytown USA</h1>
+            <p style="color: #fff; font-size: 15px; line-height: 1.65; margin: 0 0 22px; opacity: .9">An organic, hassle free option that promotes healthy eyes and fast, affordable relief.</p>
+            <a href="#products" style="display: block; text-align: center; text-decoration: none; border: 2px solid transparent; background: {{ orange }}; color: #fff; font-size: 15px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 15px 20px; border-radius: 3px" style-hover="background: #d9740f">View Dry Eye Products</a>
+            <p style="color: #fff; font-size: 13px; font-style: italic; margin: 16px 0 0; opacity: .8">HSA &amp; FSA accepted</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 09 SYMPTOM CHECKLIST -->
+    <div style="margin-bottom: 52px">
+      <sc-if value="{{ showCaptions }}" hint-placeholder-val="{{ true }}">
+        <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 12px">
+          <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">09</span>
+          <span style="font-size: 14px; font-weight: 700; color: #00254A">Symptom checklist band</span>
+          <span style="font-size: 13px; color: #005A96">Two columns on desktop, one at 390px.</span>
+        </div>
+        <div style="font-size: 12.5px; color: #46688A; margin: -6px 0 12px; line-height: 1.45">Used on: 19 pages — the standard test-page block (thyroid, diabetes, hormone, STD family, and more).</div>
+      </sc-if>
+      <div style="border: 1px solid #C0BDBA; background: #00254A; padding: 56px 40px">
+        <h3 style="color: #fff; font-size: 36px; font-weight: 700; margin: 0 0 36px; text-align: center; letter-spacing: -.005em">Do you…</h3>
+        <div style="max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px 48px">
+          <div style="display: flex; gap: 14px; align-items: flex-start; border-bottom: 1px solid rgba(255,255,255,.18); padding-bottom: 16px">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg>
+            <span style="color: #fff; font-size: 17px; line-height: 1.5">Have sensitive or sore eyes</span>
+          </div>
+          <div style="display: flex; gap: 14px; align-items: flex-start; border-bottom: 1px solid rgba(255,255,255,.18); padding-bottom: 16px">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg>
+            <span style="color: #fff; font-size: 17px; line-height: 1.5">Wear contact lenses</span>
+          </div>
+          <div style="display: flex; gap: 14px; align-items: flex-start; border-bottom: 1px solid rgba(255,255,255,.18); padding-bottom: 16px">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg>
+            <span style="color: #fff; font-size: 17px; line-height: 1.5">Suffer from dry or red eyes</span>
+          </div>
+          <div style="display: flex; gap: 14px; align-items: flex-start; border-bottom: 1px solid rgba(255,255,255,.18); padding-bottom: 16px">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg>
+            <span style="color: #fff; font-size: 17px; line-height: 1.5">React to eye makeup or enhanced eyelashes</span>
+          </div>
+          <div style="display: flex; gap: 14px; align-items: flex-start; border-bottom: 1px solid rgba(255,255,255,.18); padding-bottom: 16px">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg>
+            <span style="color: #fff; font-size: 17px; line-height: 1.5">Spend long hours in front of a computer</span>
+          </div>
+          <div style="display: flex; gap: 14px; align-items: flex-start; border-bottom: 1px solid rgba(255,255,255,.18); padding-bottom: 16px">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg>
+            <span style="color: #fff; font-size: 17px; line-height: 1.5">Use over the counter eye drops every day</span>
+          </div>
+          <div style="display: flex; gap: 14px; align-items: flex-start; border-bottom: 1px solid rgba(255,255,255,.18); padding-bottom: 16px">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg>
+            <span style="color: #fff; font-size: 17px; line-height: 1.5">Work outside or in dry, dusty conditions</span>
+          </div>
+          <div style="display: flex; gap: 14px; align-items: flex-start; border-bottom: 1px solid rgba(255,255,255,.18); padding-bottom: 16px">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg>
+            <span style="color: #fff; font-size: 17px; line-height: 1.5">Want faster relief than your current drops give</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 09b SYMPTOM CHECKLIST — WITH IMAGERY -->
+    <div style="margin-bottom: 52px">
+      <sc-if value="{{ showCaptions }}" hint-placeholder-val="{{ true }}">
+        <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 12px">
+          <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">09b</span>
+          <span style="font-size: 14px; font-weight: 700; color: #00254A">Symptom checklist — with imagery</span>
+          <span style="font-size: 13px; color: #005A96">Three columns, one photo above each.</span>
+        </div>
+        <div style="font-size: 12.5px; color: #46688A; margin: -6px 0 12px; line-height: 1.45">Variant used on Dry Eyes; the plain version covers the standard test pages.</div>
+      </sc-if>
+      <div style="border: 1px solid #C0BDBA; background: #00254A; padding: 56px 40px">
+        <h3 style="color: #fff; font-size: 32px; line-height: 1.2; font-weight: 700; margin: 0 0 40px; text-align: center">YourTears might be right for you:</h3>
+        <div style="max-width: 1000px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px 30px; align-items: start">
+          <div style="display: flex; flex-direction: column; gap: 20px">
+            <div style="height: 170px; overflow: hidden"><img src="./uploads/working-outside.jpg" alt="Working outside" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+            <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px">
+              <li style="display: flex; gap: 11px; align-items: flex-start; color: #fff; font-size: 15px; line-height: 1.5"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg><span>If you have sensitive or sore eyes</span></li>
+              <li style="display: flex; gap: 11px; align-items: flex-start; color: #fff; font-size: 15px; line-height: 1.5"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg><span>If you have dry or red eyes</span></li>
+              <li style="display: flex; gap: 11px; align-items: flex-start; color: #fff; font-size: 15px; line-height: 1.5"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg><span>If you suffer from allergies</span></li>
+              <li style="display: flex; gap: 11px; align-items: flex-start; color: #fff; font-size: 15px; line-height: 1.5"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg><span>If you work outside</span></li>
+              <li style="display: flex; gap: 11px; align-items: flex-start; color: #fff; font-size: 15px; line-height: 1.5"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg><span>If you spend time in front of a computer</span></li>
+            </ul>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 20px">
+            <div style="height: 170px; overflow: hidden"><img src="./uploads/Women-with-Makeup.jpg" alt="Eye makeup sensitivity" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+            <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px">
+              <li style="display: flex; gap: 11px; align-items: flex-start; color: #fff; font-size: 15px; line-height: 1.5"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg><span>If you wear contact lenses</span></li>
+              <li style="display: flex; gap: 11px; align-items: flex-start; color: #fff; font-size: 15px; line-height: 1.5"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg><span>If you are sensitive to eye makeup or enhanced eyelashes</span></li>
+              <li style="display: flex; gap: 11px; align-items: flex-start; color: #fff; font-size: 15px; line-height: 1.5"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg><span>If your hormone levels aren’t regulated</span></li>
+              <li style="display: flex; gap: 11px; align-items: flex-start; color: #fff; font-size: 15px; line-height: 1.5"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg><span>If you use over-the-counter eye drops every day</span></li>
+              <li style="display: flex; gap: 11px; align-items: flex-start; color: #fff; font-size: 15px; line-height: 1.5"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg><span>If you want faster relief from your current eye drops</span></li>
+            </ul>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 20px">
+            <div style="height: 170px; overflow: hidden"><img src="./uploads/Women-Sick.jpg" alt="Auto immune and treatment" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+            <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px">
+              <li style="display: flex; gap: 11px; align-items: flex-start; color: #fff; font-size: 15px; line-height: 1.5"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg><span>If you deal with auto-immune disease(s)</span></li>
+              <li style="display: flex; gap: 11px; align-items: flex-start; color: #fff; font-size: 15px; line-height: 1.5"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg><span>If you are undergoing cancer treatment</span></li>
+              <li style="display: flex; gap: 11px; align-items: flex-start; color: #fff; font-size: 15px; line-height: 1.5"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg><span>If your current eye drops sting or irritate</span></li>
+              <li style="display: flex; gap: 11px; align-items: flex-start; color: #fff; font-size: 15px; line-height: 1.5"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg><span>If the ingredients on your current drops are hard to understand</span></li>
+              <li style="display: flex; gap: 11px; align-items: flex-start; color: #fff; font-size: 15px; line-height: 1.5"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg><span>If you want to save money on prescription eye drops</span></li>
+            </ul>
+          </div>
+        </div>
+        <div style="display: flex; justify-content: center; margin-top: 44px">
+          <a href="#" style="display: inline-block; text-decoration: none; border: 2px solid transparent; background: {{ orange }}; color: #fff; font-size: 14px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 14px 28px; border-radius: 3px">View Dry Eye Products</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 10 INDUSTRIES GRID -->
+    <div style="margin-bottom: 0">
+      <sc-if value="{{ showCaptions }}" hint-placeholder-val="{{ true }}">
+        <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 12px">
+          <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">10</span>
+          <span style="font-size: 14px; font-weight: 700; color: #00254A">Industries grid</span>
+          <span style="font-size: 13px; color: #005A96">Reuses the Featured Tests icon language.</span>
+        </div>
+        <div style="font-size: 12.5px; color: #46688A; margin: -6px 0 12px; line-height: 1.45">Used on: 3 pages — the occupational/employer family.</div>
+      </sc-if>
+      <div style="border: 1px solid #C0BDBA; background: #00254A; padding: 56px 40px">
+        <h3 style="color: #fff; font-size: 36px; font-weight: 700; margin: 0 0 40px; text-align: center; letter-spacing: -.005em">Industries we serve</h3>
+        <div style="max-width: 960px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 20px">
+          <div style="border: 1px solid rgba(255,255,255,.28); padding: 28px 16px; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center" style-hover="border-color: #fff">
+            <svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 17h17"></path><path d="M5 17a7 7 0 0 1 14 0"></path><path d="M12 3v7"></path><path d="M9 4.2 12 3l3 1.2"></path></svg>
+            <span style="color: #fff; font-size: 15px; font-weight: 500; line-height: 1.4">Construction</span>
+          </div>
+          <div style="border: 1px solid rgba(255,255,255,.28); padding: 28px 16px; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center" style-hover="border-color: #fff">
+            <svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 7h10v9h-10z"></path><path d="M12.5 10.5h4.5l3 3.5V16h-7.5z"></path><circle cx="6.5" cy="18" r="2"></circle><circle cx="17" cy="18" r="2"></circle></svg>
+            <span style="color: #fff; font-size: 15px; font-weight: 500; line-height: 1.4">Transportation &amp; DOT</span>
+          </div>
+          <div style="border: 1px solid rgba(255,255,255,.28); padding: 28px 16px; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center" style-hover="border-color: #fff">
+            <svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V9.5l8-5.5 8 5.5V20"></path><path d="M4 20h16"></path><path d="M10 20v-6h4v6"></path></svg>
+            <span style="color: #fff; font-size: 15px; font-weight: 500; line-height: 1.4">Government</span>
+          </div>
+          <div style="border: 1px solid rgba(255,255,255,.28); padding: 28px 16px; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center" style-hover="border-color: #fff">
+            <svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v6a5 5 0 0 0 10 0V3"></path><path d="M5 3h4"></path><path d="M15 3h4"></path><path d="M12 14v3a3 3 0 0 0 6 0v-1"></path><circle cx="19" cy="14.5" r="1.8"></circle></svg>
+            <span style="color: #fff; font-size: 15px; font-weight: 500; line-height: 1.4">Healthcare</span>
+          </div>
+          <div style="border: 1px solid rgba(255,255,255,.28); padding: 28px 16px; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center" style-hover="border-color: #fff">
+            <svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20V10l6 4V10l6 4V6l5 3v11z"></path><path d="M3 20h18"></path></svg>
+            <span style="color: #fff; font-size: 15px; font-weight: 500; line-height: 1.4">Manufacturing</span>
+          </div>
+          <div style="border: 1px solid rgba(255,255,255,.28); padding: 28px 16px; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center" style-hover="border-color: #fff">
+            <svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8.5 12 4.5l9.5 4L12 12.5z"></path><path d="M6.5 10.5V16c0 1.5 2.5 3 5.5 3s5.5-1.5 5.5-3v-5.5"></path><path d="M21 9v5"></path></svg>
+            <span style="color: #fff; font-size: 15px; font-weight: 500; line-height: 1.4">Education</span>
+          </div>
+          <div style="border: 1px solid rgba(255,255,255,.28); padding: 28px 16px; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center" style-hover="border-color: #fff">
+            <svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7.5" width="18" height="12" rx="1.5"></rect><path d="M9 7.5V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5v2"></path><path d="M3 12h18"></path></svg>
+            <span style="color: #fff; font-size: 15px; font-weight: 500; line-height: 1.4">Corporate &amp; Legal</span>
+          </div>
+          <div style="border: 1px solid rgba(255,255,255,.28); padding: 28px 16px; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center" style-hover="border-color: #fff">
+            <svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20V9l9-5 9 5v11"></path><path d="M3 20h18"></path><rect x="8" y="13" width="8" height="7"></rect></svg>
+            <span style="color: #fff; font-size: 15px; font-weight: 500; line-height: 1.4">Warehouse &amp; Logistics</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 11 FORM -->
+    <div style="margin-bottom: 52px">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 4px">
+        <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">11</span>
+        <span style="font-size: 14px; font-weight: 700; color: #00254A">Form (WPForms)</span>
+        <span style="font-size: 13px; color: #005A96">Labels above fields, one field in error state.</span>
+      </div>
+      <div style="font-size: 12.5px; color: #46688A; margin: 0 0 12px; line-height: 1.45">Used on: contact, lead, and agreement forms sitewide (WPForms) — functional plugin, restyle only.</div>
+
+      <div style="border: 1px solid #C0BDBA; background: #fff; padding: 56px 40px">
+        <h3 style="font-size: 36px; font-weight: 700; color: #005A96; margin: 0 0 12px; text-align: center; letter-spacing: -.005em">Contact Us</h3>
+        <p style="font-size: 14px; color: #00254A; margin: 0 0 34px; text-align: center">Fields marked <span style="color: #B3261E">*</span> are required.</p>
+        <div style="max-width: 660px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 22px">
+          <div><label style="font-size: 14px; font-weight: 700; color: #00254A; display: block; margin-bottom: 7px">First Name <span style="color: #B3261E; font-weight: 400">*</span></label><div style="border: 1px solid #C0BDBA; border-radius: 3px; padding: 12px 14px; font-size: 15px; color: #46688A; background: #fff">Jordan</div></div>
+          <div><label style="font-size: 14px; font-weight: 700; color: #00254A; display: block; margin-bottom: 7px">Last Name <span style="color: #B3261E; font-weight: 400">*</span></label><div style="border: 1px solid #C0BDBA; border-radius: 3px; padding: 12px 14px; font-size: 15px; color: #46688A; background: #fff">Reyes</div></div>
+          <div><label style="font-size: 14px; font-weight: 700; color: #00254A; display: block; margin-bottom: 7px">Phone</label><div style="border: 1px solid #C0BDBA; border-radius: 3px; padding: 12px 14px; font-size: 15px; color: #46688A; background: #fff">(864) 271-3210</div></div>
+          <div>
+            <label style="font-size: 14px; font-weight: 700; color: #00254A; display: block; margin-bottom: 7px">Email Address <span style="color: #B3261E; font-weight: 400">*</span></label>
+            <div style="border: 1px solid #B3261E; border-radius: 3px; padding: 12px 14px; font-size: 15px; color: #00254A; background: #fff">jordan.reyes@</div>
+            <div style="font-size: 12.5px; color: #B3261E; margin-top: 6px">Please enter a valid email address.</div>
+          </div>
+        </div>
+        <div style="max-width: 660px; margin: 22px auto 0">
+          <label style="font-size: 14px; font-weight: 700; color: #00254A; display: block; margin-bottom: 7px">How can we help? <span style="color: #B3261E; font-weight: 400">*</span></label>
+          <div style="border: 1px solid #C0BDBA; border-radius: 3px; padding: 12px 14px; font-size: 15px; color: #46688A; background: #fff; min-height: 96px">I would like to schedule an annual wellness panel.</div>
+        </div>
+        <div style="max-width: 660px; margin: 26px auto 0">
+          <button style="border: 2px solid transparent; background: {{ orange }}; color: #fff; font-size: 14px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 14px 34px; border-radius: 3px; cursor: pointer; font-family: inherit">Submit</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 12 BLOG CARDS -->
+    <div style="margin-bottom: 52px">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 4px">
+        <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">12</span>
+        <span style="font-size: 14px; font-weight: 700; color: #00254A">Blog post card grid</span>
+        <span style="font-size: 13px; color: #005A96">Image, dark-blue title, excerpt, date, royal link.</span>
+      </div>
+      <div style="font-size: 12.5px; color: #46688A; margin: 0 0 12px; line-height: 1.45">Used on: the blog listing page (Divi blog grid, AJAX pagination) — functional, restyle only.</div>
+
+      <div style="border: 1px solid #C0BDBA; background: #fff; padding: 56px 40px">
+        <h3 style="font-size: 36px; font-weight: 700; color: #005A96; margin: 0 0 40px; text-align: center; letter-spacing: -.005em">From the Blog</h3>
+        <div style="max-width: 980px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 28px">
+          <div style="border: 1px solid #C0BDBA; display: flex; flex-direction: column">
+            <div style="height: 180px; border-bottom: 1px solid #C0BDBA"><image-slot id="apl-blog-1" shape="rect" fit="cover" placeholder="Blog post image"></image-slot></div>
+            <div style="padding: 22px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+              <div style="font-size: 18px; font-weight: 700; color: #00254A; line-height: 1.3">Building a safer workplace: why background checks matter</div>
+              <p style="font-size: 14.5px; line-height: 1.6; margin: 0; flex: 1">Informed hiring decisions protect your team and your bottom line. Here is what a thorough screening covers.</p>
+              <div style="font-size: 12.5px; color: #46688A">August 14, 2026</div>
+              <a href="#" style="font-size: 14px; font-weight: 700; color: #005A96; text-decoration: underline; text-underline-offset: 3px">Read More</a>
+            </div>
+          </div>
+          <div style="border: 1px solid #C0BDBA; display: flex; flex-direction: column">
+            <div style="height: 180px; border-bottom: 1px solid #C0BDBA"><image-slot id="apl-blog-2" shape="rect" fit="cover" placeholder="Blog post image"></image-slot></div>
+            <div style="padding: 22px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+              <div style="font-size: 18px; font-weight: 700; color: #00254A; line-height: 1.3">Is your diet causing hidden health issues?</div>
+              <p style="font-size: 14.5px; line-height: 1.6; margin: 0; flex: 1">Overlooked micronutrient deficiencies can be the quiet cause of ongoing fatigue and low immunity.</p>
+              <div style="font-size: 12.5px; color: #46688A">July 29, 2026</div>
+              <a href="#" style="font-size: 14px; font-weight: 700; color: #005A96; text-decoration: underline; text-underline-offset: 3px">Read More</a>
+            </div>
+          </div>
+          <div style="border: 1px solid #C0BDBA; display: flex; flex-direction: column">
+            <div style="height: 180px; border-bottom: 1px solid #C0BDBA"><image-slot id="apl-blog-3" shape="rect" fit="cover" placeholder="Blog post image"></image-slot></div>
+            <div style="padding: 22px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+              <div style="font-size: 18px; font-weight: 700; color: #00254A; line-height: 1.3">What to expect at your first DOT physical</div>
+              <p style="font-size: 14.5px; line-height: 1.6; margin: 0; flex: 1">A short walkthrough of the exam, the paperwork to bring, and how quickly you get certified.</p>
+              <div style="font-size: 12.5px; color: #46688A">July 8, 2026</div>
+              <a href="#" style="font-size: 14px; font-weight: 700; color: #005A96; text-decoration: underline; text-underline-offset: 3px">Read More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= PART C ================= -->
+    <div style="margin: 0 0 26px; break-after: avoid; border-bottom: 2px solid #005A96; padding-bottom: 10px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px">
+      <span style="font-size: 24px; font-weight: 900; color: #00254A; letter-spacing: -.01em">Part C — B2B blocks</span>
+      <span style="font-size: 14px; color: #46688A; line-height: 1.4">Specced for completeness; build deferred, out of current restyle scope. Dark blue leads, royal secondary, orange action.</span>
+    </div>
+
+    <div style="margin-bottom: 44px">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 4px">
+        <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">C1</span>
+        <span style="font-size: 14px; font-weight: 700; color: #00254A">B2B hero</span>
+        <span style="font-size: 13px; color: #005A96">Dark leads; ghost phone beside the orange action.</span>
+      </div>
+      <div style="font-size: 12.5px; color: #46688A; margin: 0 0 12px; line-height: 1.45">Proposed for the employer solutions family.</div>
+
+      <div style="border: 1px solid #C0BDBA; background: #00254A; padding: 52px 40px">
+        <div style="max-width: 860px; margin: 0 auto">
+          <h1 style="color: #fff; font-size: 44px; line-height: 1.1; font-weight: 700; margin: 0 0 18px; letter-spacing: -.01em">Employer Solutions: Drug &amp; Alcohol Testing</h1>
+          <p style="color: #fff; font-size: 16px; line-height: 1.6; margin: 0 0 28px; opacity: .9; max-width: 60ch">Pre-employment, random, post-accident, and reasonable suspicion testing, managed end to end with dependable local turnaround.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 16px">
+            <span style="display: inline-flex; align-items: center; gap: 10px; border: 2px solid #fff; color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .06em; padding: 12px 24px; border-radius: 3px">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M6 3h4l2 4-2.5 1.5a10 10 0 0 0 5 5L16 11l4 2v4a2 2 0 0 1-2.2 2A15 15 0 0 1 4 5.2A2 2 0 0 1 6 3Z"></path></svg>
+              (864) 271-3210
+            </span>
+            <span style="display: inline-block; border: 2px solid transparent; background: {{ orange }}; color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 12px 24px; border-radius: 3px">View Our Solutions</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-bottom: 44px">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 4px">
+        <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">C2</span>
+        <span style="font-size: 14px; font-weight: 700; color: #00254A">Expander band</span>
+        <span style="font-size: 13px; color: #005A96">Royal band; orange circular control opens a white panel.</span>
+      </div>
+      <div style="font-size: 12.5px; color: #46688A; margin: 0 0 12px; line-height: 1.45">Proposed for compliance and policy detail.</div>
+
+      <div style="border: 1px solid #C0BDBA; background: #005A96; padding: 44px 40px">
+        <div style="max-width: 820px; margin: 0 auto">
+          <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px">
+            <h3 style="color: #fff; font-size: 28px; font-weight: 700; margin: 0; line-height: 1.2">What a DOT compliance program includes</h3>
+            <span style="width: 44px; height: 44px; border-radius: 50%; background: {{ orange }}; color: #fff; font-size: 26px; font-weight: 300; line-height: 1; display: flex; align-items: center; justify-content: center; flex: none">+</span>
+          </div>
+          <div style="background: #fff; padding: 26px 28px; margin-top: 24px">
+            <p style="font-size: 15.5px; line-height: 1.75; margin: 0 0 14px">Policy development, supervisor training, random pool management, and Clearinghouse reporting, all handled by one local team so your files stay audit ready.</p>
+            <p style="font-size: 15.5px; line-height: 1.75; margin: 0">Results and documentation are returned through a single point of contact, with the chain of custody recorded at every step.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-bottom: 0">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 4px">
+        <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">C3</span>
+        <span style="font-size: 14px; font-weight: 700; color: #00254A">Solutions card grid</span>
+        <span style="font-size: 13px; color: #005A96">Dark titles, service list, one orange action per card.</span>
+      </div>
+      <div style="font-size: 12.5px; color: #46688A; margin: 0 0 12px; line-height: 1.45">Proposed for the employer solutions index.</div>
+
+      <div style="border: 1px solid #C0BDBA; background: #fff; padding: 56px 40px">
+        <div style="max-width: 980px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px">
+          <div style="border: 1px solid #C0BDBA; padding: 28px 24px; display: flex; flex-direction: column; gap: 16px">
+            <div style="font-size: 20px; font-weight: 700; color: #00254A; line-height: 1.25">Drug &amp; Alcohol Testing</div>
+            <ul style="font-size: 15px; line-height: 1.7; margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; flex: 1">
+              <li>Pre-employment screening</li>
+              <li>Random pool management</li>
+              <li>Post-accident testing</li>
+              <li>Reasonable suspicion</li>
+            </ul>
+            <div><span style="display: inline-block; border: 2px solid transparent; background: {{ orange }}; color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 12px 24px; border-radius: 3px">Learn More</span></div>
+          </div>
+          <div style="border: 1px solid #C0BDBA; padding: 28px 24px; display: flex; flex-direction: column; gap: 16px">
+            <div style="font-size: 20px; font-weight: 700; color: #00254A; line-height: 1.25">DOT Solutions</div>
+            <ul style="font-size: 15px; line-height: 1.7; margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; flex: 1">
+              <li>DOT physicals</li>
+              <li>Policy development</li>
+              <li>FMCSA Clearinghouse</li>
+              <li>Compliance services</li>
+            </ul>
+            <div><span style="display: inline-block; border: 2px solid transparent; background: {{ orange }}; color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 12px 24px; border-radius: 3px">Learn More</span></div>
+          </div>
+          <div style="border: 1px solid #C0BDBA; padding: 28px 24px; display: flex; flex-direction: column; gap: 16px">
+            <div style="font-size: 20px; font-weight: 700; color: #00254A; line-height: 1.25">Background Screening</div>
+            <ul style="font-size: 15px; line-height: 1.7; margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; flex: 1">
+              <li>Criminal record checks</li>
+              <li>Employment verification</li>
+              <li>MVR and license checks</li>
+              <li>Ongoing monitoring</li>
+            </ul>
+            <div><span style="display: inline-block; border: 2px solid transparent; background: {{ orange }}; color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 12px 24px; border-radius: 3px">Learn More</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;orangeHex&quot;:{&quot;editor&quot;:&quot;color&quot;,&quot;default&quot;:&quot;#F6871F&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;options&quot;:[&quot;#F6871F&quot;,&quot;#E4761A&quot;,&quot;#D2691E&quot;,&quot;#C05A10&quot;],&quot;section&quot;:&quot;Provisional tokens&quot;},&quot;showCaptions&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Sheet&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      orange: this.props.orangeHex ?? '#F6871F',
+      showCaptions: this.props.showCaptions ?? true,
+    };
+  }
+}
+</script>
+</body>
+</html>

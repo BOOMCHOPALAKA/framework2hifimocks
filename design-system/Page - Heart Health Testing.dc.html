@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&amp;display=swap" rel="stylesheet">
+  <script src="./image-slot.js"></script>
+  <style>
+    body { margin: 0; background: #EEF0F2; }
+    a { color: #005A96; }
+    a:hover { color: #00254A; }
+  </style>
+</helmet>
+
+<div style="font-family: Roboto, Arial, Helvetica, sans-serif; color: #00254A; background: #EEF0F2; padding: 48px 24px 96px; -webkit-font-smoothing: antialiased">
+  <div style="max-width: 1180px; margin: 0 auto">
+    <div style="border-bottom: 3px solid #00254A; padding-bottom: 20px; margin-bottom: 12px">
+      <div style="font-size: 12px; font-weight: 700; letter-spacing: .16em; color: #005A96; margin-bottom: 10px">ARCPOINT LABS &nbsp;/&nbsp; DESIGN SYSTEM / HEART HEALTH PAGE</div>
+      
+      <p style="font-size: 16px; line-height: 1.6; margin: 14px 0 0; max-width: 62ch">The <b>Heart Health</b> page mocked up utilizing the proposed design system: interior hero, popular tests grid, symptom checklist band, three-step, benefits with an orange CTA, closing CTA, footer. Desktop and mobile artboards, one above the other.</p>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 10px 18px; margin-bottom: 48px; font-size: 13px; line-height: 1.5">
+      <span style="display: inline-flex; align-items: center; gap: 8px; border: 1px solid #F6871F; background: #FFF6EC; padding: 8px 12px; border-radius: 2px; font-weight: 500">
+        <span style="width: 12px; height: 12px; background: #F6871F; border-radius: 2px; flex: none"></span>
+        Orange shown is provisional pending final brand hex.
+      </span>
+      <span style="display: inline-flex; align-items: center; border: 1px solid #C0BDBA; padding: 8px 12px; border-radius: 2px">Photography, step cutouts and logo are production assets. Prices are placeholder.</span>
+      <span style="display: inline-flex; align-items: center; border: 1px solid #C0BDBA; padding: 8px 12px; border-radius: 2px">Composed only from approved blocks on the block sheet.</span>
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 16px">
+
+    <div data-screen-label="P2-D" style="margin-bottom: 64px">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 12px">
+        <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">P2-D</span>
+        <span style="font-size: 14px; font-weight: 700; color: #00254A">Heart health testing — desktop</span>
+        <span style="font-size: 13px; color: #005A96">Test-page archetype; reusable for thyroid, diabetes, and hormone pages.</span>
+      </div>
+      <div style="width: 1120px; border: 1px solid #C0BDBA; background: #fff; overflow: hidden">
+      <div style="background: #005A96">
+        <div style="padding: 18px 22px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px">
+          <img src="./uploads/apl-20-years-white.png" alt="ARCpoint Labs — 20 Years of Trusted Service" style="height: 96px; width: auto; flex: none">
+          <div style="display: flex; flex-direction: column; gap: 4px; color: #fff; font-size: 12.5px; line-height: 1.3; flex: 1 1 200px">
+            <span style="display: inline-flex; align-items: center; gap: 7px; flex-wrap: wrap"><img src="https://env-arcpointlabscom-staging.kinsta.cloud/anytown-usa/wp-content/themes/arcpointchild/img/header/header_location_b2c.svg" alt="" style="width: 13px; height: 13px; flex: none">ARCpoint Labs of Anytown USA <a href="#" style="color: {{ orange }}; font-size: 12.5px; text-decoration: underline; text-underline-offset: 2px">change location</a></span>
+            <span style="display: inline-flex; align-items: center; gap: 7px"><img src="https://env-arcpointlabscom-staging.kinsta.cloud/anytown-usa/wp-content/themes/arcpointchild/img/header/header_phone_b2c.svg" alt="" style="width: 13px; height: 13px; flex: none">(864) 271-3210</span>
+          </div>
+          <div style="flex: 1 1 220px; display: flex; align-items: center; gap: 10px; background: #fff; border-radius: 999px; padding: 12px 20px; color: #46688A; font-size: 14px">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="{{ orange }}" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4 4"></path></svg>
+            Search for tests…
+          </div>
+          <a href="#" style="display: inline-block; text-decoration: none; border: 2px solid transparent; background: {{ orange }}; color: #fff; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; border-radius: 3px; flex: none; font-size: 13px; padding: 12px 22px">View All Tests</a>
+        </div>
+        <div style="padding: 0 22px 18px">
+          <div style="border-top: 2px solid #fff; padding-top: 18px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 30px; font-size: 14.5px; font-weight: 500">
+            <a href="#" style="color: #fff; text-decoration: none">Health &amp; Wellness</a>
+            <a href="#" style="color: #fff; text-decoration: none">Drug &amp; Alcohol</a>
+            <a href="#" style="color: #fff; text-decoration: none">Paternity &amp; DNA</a>
+            <a href="#" style="color: #fff; text-decoration: none">STD</a>
+            <a href="#" style="color: #fff; text-decoration: none">Dry Eyes</a>
+            <a href="#" style="color: #fff; text-decoration: none">Occupational Health</a>
+            <a href="#" style="color: #fff; text-decoration: none">Employer Solutions</a>
+          </div>
+        </div>
+      </div>
+
+      <div style="background: #00254A; padding: 52px 40px">
+        <div style="max-width: 1000px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px; align-items: center">
+          <div>
+            <h1 style="color: #fff; font-size: 40px; line-height: 1.1; font-weight: 700; margin: 0 0 16px; letter-spacing: -.01em">Heart Health Testing with ARCpoint Labs</h1>
+            <p style="color: #fff; font-size: 16px; line-height: 1.65; margin: 0 0 26px; opacity: .9">At ARCpoint Labs, we’re dedicated to safeguarding your heart health. Our comprehensive heart health screening provides valuable information that empowers you to lead a heart-healthy life.</p>
+            <a href="#" style="display: inline-block; text-decoration: none; border: 2px solid transparent; background: {{ orange }}; color: #fff; font-size: 14px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 14px 28px; border-radius: 3px">View Popular Health Tests</a>
+            <p style="color: #fff; font-size: 13px; font-style: italic; margin: 16px 0 0; opacity: .82">HSA &amp; FSA Accepted</p>
+          </div>
+          <div style="height: 300px; overflow: hidden"><img src="./uploads/Updated-Heart-Heath.jpg" alt="Family outdoors" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+        </div>
+      </div>
+
+      <div style="background: #fff; padding: 60px 40px">
+        <h3 style="font-size: 34px; font-weight: 700; color: #005A96; margin: 0 0 36px; text-align: center; text-transform: uppercase; letter-spacing: .01em">Popular Tests</h3>
+        <div style="max-width: 940px; margin: 0 auto 36px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px">
+          <div style="border: 1px solid #C0BDBA; padding: 26px 16px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#005A96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-9.2A3.9 3.9 0 0 1 12 8a3.9 3.9 0 0 1 7 2.8C19 15.6 12 20 12 20Z"></path></svg>
+            <span style="font-size: 15px; font-weight: 700; color: #005A96; line-height: 1.35">Heart Health Comprehensive</span>
+            <span style="font-size: 15px; font-weight: 700; color: #00254A">Call for pricing</span>
+          </div>
+          <div style="border: 1px solid #C0BDBA; padding: 26px 16px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#005A96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"></path><path d="M10 3v10.5a2.8 2.8 0 0 0 4 2.5 2.8 2.8 0 0 0 0-5"></path><path d="M14 3v9"></path></svg>
+            <span style="font-size: 15px; font-weight: 700; color: #005A96; line-height: 1.35">T3 Free Test</span>
+            <span style="font-size: 15px; font-weight: 700; color: #00254A">$25.00</span>
+          </div>
+          <div style="border: 1px solid #C0BDBA; padding: 26px 16px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#005A96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"></path><path d="M10 3v10.5a2.8 2.8 0 0 0 4 2.5 2.8 2.8 0 0 0 0-5"></path><path d="M14 3v9"></path></svg>
+            <span style="font-size: 15px; font-weight: 700; color: #005A96; line-height: 1.35">Thyroid Stimulating Hormone (TSH) Test</span>
+            <span style="font-size: 15px; font-weight: 700; color: #00254A">$49.00</span>
+          </div>
+          <div style="border: 1px solid #C0BDBA; padding: 26px 16px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#005A96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"></path><path d="M10 3v10.5a2.8 2.8 0 0 0 4 2.5 2.8 2.8 0 0 0 0-5"></path><path d="M14 3v9"></path></svg>
+            <span style="font-size: 15px; font-weight: 700; color: #005A96; line-height: 1.35">T4 Free Test</span>
+            <span style="font-size: 15px; font-weight: 700; color: #00254A">$25.00</span>
+          </div>
+          <div style="border: 1px solid #C0BDBA; padding: 26px 16px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#005A96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-9.2A3.9 3.9 0 0 1 12 8a3.9 3.9 0 0 1 7 2.8C19 15.6 12 20 12 20Z"></path></svg>
+            <span style="font-size: 15px; font-weight: 700; color: #005A96; line-height: 1.35">C-Reactive Protein (CRP), Inflammation</span>
+            <span style="font-size: 15px; font-weight: 700; color: #00254A">$39.00</span>
+          </div>
+          <div style="border: 1px solid #C0BDBA; padding: 26px 16px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#005A96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-9.2A3.9 3.9 0 0 1 12 8a3.9 3.9 0 0 1 7 2.8C19 15.6 12 20 12 20Z"></path></svg>
+            <span style="font-size: 15px; font-weight: 700; color: #005A96; line-height: 1.35">Cholesterol (Lipid) Panel</span>
+            <span style="font-size: 15px; font-weight: 700; color: #00254A">$23.00</span>
+          </div>
+          <div style="border: 1px solid #C0BDBA; padding: 26px 16px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#005A96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-9.2A3.9 3.9 0 0 1 12 8a3.9 3.9 0 0 1 7 2.8C19 15.6 12 20 12 20Z"></path></svg>
+            <span style="font-size: 15px; font-weight: 700; color: #005A96; line-height: 1.35">Heart Health Basic</span>
+            <span style="font-size: 15px; font-weight: 700; color: #00254A">$200.00</span>
+          </div>
+        </div>
+        <div style="text-align: center"><a href="#" style="display: inline-block; text-decoration: none; border: 2px solid transparent; background: {{ orange }}; color: #fff; font-size: 14px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 14px 28px; border-radius: 3px">View More Health Tests</a></div>
+      </div>
+
+      <div style="background: #00254A; padding: 60px 40px">
+        <h3 style="color: #fff; font-size: 34px; font-weight: 700; margin: 0 0 36px; text-align: center">Symptoms of Heart Problems</h3>
+        <div style="max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px 48px">
+          <div style="display: flex; gap: 14px; align-items: flex-start; border-bottom: 1px solid rgba(255,255,255,.18); padding-bottom: 16px">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg>
+            <span style="color: #fff; font-size: 17px; line-height: 1.5">Fatigue, shortness of breath, or chest pain</span>
+          </div>
+          <div style="display: flex; gap: 14px; align-items: flex-start; border-bottom: 1px solid rgba(255,255,255,.18); padding-bottom: 16px">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg>
+            <span style="color: #fff; font-size: 17px; line-height: 1.5">Irregular heartbeat or palpitations</span>
+          </div>
+          <div style="display: flex; gap: 14px; align-items: flex-start; border-bottom: 1px solid rgba(255,255,255,.18); padding-bottom: 16px">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg>
+            <span style="color: #fff; font-size: 17px; line-height: 1.5">High blood pressure or cholesterol</span>
+          </div>
+          <div style="display: flex; gap: 14px; align-items: flex-start; border-bottom: 1px solid rgba(255,255,255,.18); padding-bottom: 16px">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg>
+            <span style="color: #fff; font-size: 17px; line-height: 1.5">Family history of heart disease</span>
+          </div>
+          <div style="display: flex; gap: 14px; align-items: flex-start; border-bottom: 1px solid rgba(255,255,255,.18); padding-bottom: 16px">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg>
+            <span style="color: #fff; font-size: 17px; line-height: 1.5">Unexplained dizziness or fainting</span>
+          </div>
+          <div style="display: flex; gap: 14px; align-items: flex-start; border-bottom: 1px solid rgba(255,255,255,.18); padding-bottom: 16px">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg>
+            <span style="color: #fff; font-size: 17px; line-height: 1.5">Swelling in the legs, ankles, or abdomen</span>
+          </div>
+        </div>
+        <p style="color: #fff; font-size: 18px; font-weight: 700; text-align: center; margin: 34px auto 0; max-width: 60ch">Don’t ignore the signs and symptoms. Take action today to ensure a healthier tomorrow.</p>
+      </div>
+
+      <div style="background: #00254A; padding: 60px 40px; border-top: 1px solid rgba(255,255,255,.18)">
+        <h3 style="color: #fff; font-size: 34px; font-weight: 700; margin: 0 0 40px; text-align: center">How It Works</h3>
+        <div style="max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px">
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center">
+            <img src="./uploads/SearchTests.png" alt="Step 1" style="width: 150px; height: 190px; object-fit: contain; display: block">
+            <p style="color: #fff; font-size: 15px; line-height: 1.55; margin: 0">Search for tests and schedule an appointment</p>
+          </div>
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center">
+            <img src="./uploads/Qualified-Staff-2025.png" alt="Step 2" style="width: 150px; height: 190px; object-fit: contain; display: block">
+            <p style="color: #fff; font-size: 15px; line-height: 1.55; margin: 0">Our qualified staff will collect your test sample</p>
+          </div>
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center">
+            <img src="./uploads/ResultsImage.png" alt="Step 3" style="width: 150px; height: 190px; object-fit: contain; display: block">
+            <p style="color: #fff; font-size: 15px; line-height: 1.55; margin: 0">Receive your results quickly and securely</p>
+          </div>
+        </div>
+      </div>
+
+      <div style="background: #fff; padding: 60px 40px">
+        <div style="max-width: 1000px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; align-items: center">
+          <div>
+            <h2 style="font-size: 34px; line-height: 1.15; font-weight: 700; color: #005A96; text-transform: uppercase; letter-spacing: .01em; margin: 0 0 24px">Benefits of Heart Health Screening</h2>
+            <ul style="font-size: 16px; line-height: 1.7; margin: 0 0 28px; padding-left: 22px; display: flex; flex-direction: column; gap: 12px">
+              <li><strong>Early Detection:</strong> Identify heart issues with ARCpoint Labs before they become severe.</li>
+              <li><strong>Peace of Mind:</strong> Reassurance that your heart is healthy.</li>
+              <li><strong>Proactive Approach:</strong> Take control of your health and make positive changes.</li>
+              <li><strong>Trusted Experts:</strong> Work with experienced professionals who care about your well-being.</li>
+            </ul>
+            <a href="#" style="display: inline-block; text-decoration: none; border: 2px solid transparent; background: {{ orange }}; color: #fff; font-size: 14px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 14px 28px; border-radius: 3px">View More Health Tests</a>
+            <p style="font-size: 13px; font-style: italic; margin: 16px 0 0; color: #00254A">HSA &amp; FSA Accepted</p>
+          </div>
+          <div style="height: 300px; overflow: hidden"><img src="./uploads/GroupSmiling_800x450.jpg" alt="Group smiling" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+        </div>
+      </div>
+
+      <div style="background: #00254A; padding: 52px 40px">
+        <div style="max-width: 1000px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 32px; align-items: center">
+          <div style="height: 250px; overflow: hidden"><img src="./uploads/FamilyHiking_800x450.jpg" alt="Family hiking" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+          <div>
+            <h3 style="color: #fff; font-size: 30px; line-height: 1.15; font-weight: 700; margin: 0 0 14px">Start your journey to a healthier heart!</h3>
+            <p style="color: #fff; font-size: 16px; line-height: 1.6; margin: 0 0 24px; opacity: .9">Take the first step toward a heart-healthy future by scheduling your screening with ARCpoint Labs today.</p>
+            <a href="#" style="display: inline-block; text-decoration: none; border: 2px solid transparent; background: {{ orange }}; color: #fff; font-size: 14px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 14px 28px; border-radius: 3px">View More Health Tests</a>
+            <p style="color: #fff; font-size: 13px; font-style: italic; margin: 16px 0 0; opacity: .82">HSA &amp; FSA Accepted</p>
+          </div>
+        </div>
+      </div>
+
+      <div style="background: #00254A; padding: 48px 40px">
+        <div style="max-width: 1000px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 36px">
+          <div style="display: flex; flex-direction: column; gap: 16px">
+            <div style="color: #fff; font-size: 13.5px; line-height: 1.8; opacity: .95">(864) 271-3210<br><span style="font-style: italic">101 N Main St Ste 789 Greenville, SC 29690</span></div>
+            <div style="display: flex; flex-wrap: wrap; gap: 9px">
+              <span style="width: 30px; height: 30px; border: 1px solid rgba(255,255,255,.5); border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 8h2V5h-2.2A3.8 3.8 0 0 0 10 8.8V11H8v3h2v6h3v-6h2.3l.7-3H13V9c0-.6.4-1 1-1Z"></path></svg></span>
+              <span style="width: 30px; height: 30px; border: 1px solid rgba(255,255,255,.5); border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="4"></rect><circle cx="12" cy="12" r="3.2"></circle></svg></span>
+              <span style="width: 30px; height: 30px; border: 1px solid rgba(255,255,255,.5); border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10v9"></path><circle cx="7" cy="6.5" r="1.2"></circle><path d="M12 19v-5a3 3 0 0 1 6 0v5"></path><path d="M12 10v9"></path></svg></span>
+              <span style="width: 30px; height: 30px; border: 1px solid rgba(255,255,255,.5); border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12"></path><path d="M18 6L6 18"></path></svg></span>
+              <span style="width: 30px; height: 30px; border: 1px solid rgba(255,255,255,.5); border-radius: 50%; display: flex; align-items: center; justify-content: center"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="6.5" width="17" height="11" rx="3"></rect><path d="M11 10l4 2-4 2v-4Z"></path></svg></span>
+            </div>
+          </div>
+          <div>
+            <div style="color: {{ orange }}; font-size: 14px; font-weight: 700; letter-spacing: .05em; margin-bottom: 14px">Operational Times</div>
+            <div style="color: #fff; font-size: 13px; line-height: 1.85; opacity: .9; display: grid; grid-template-columns: auto auto; gap: 0 14px"><span>Monday</span><span>10:00 AM – 04:00 PM</span><span>Tuesday</span><span>10:00 AM – 04:00 PM</span><span>Wednesday</span><span>10:00 AM – 04:00 PM</span><span>Thursday</span><span>10:00 AM – 04:00 PM</span><span>Friday</span><span>10:00 AM – 04:00 PM</span><span>Saturday</span><span>08:00 AM – 08:00 PM</span><span>Sunday</span><span>By Appointment Only</span></div>
+          </div>
+          <div>
+            <div style="color: {{ orange }}; font-size: 14px; font-weight: 700; letter-spacing: .05em; margin-bottom: 14px">Quick Links</div>
+            <div style="display: flex; flex-direction: column; gap: 8px; font-size: 13.5px">
+              <a href="#" style="color: #fff; text-decoration: none">About Us</a>
+              <a href="#" style="color: #fff; text-decoration: none">View Blog</a>
+              <a href="#" style="color: #fff; text-decoration: none">View Webinars</a>
+              <a href="#" style="color: #fff; text-decoration: none">Frequently Asked Questions</a>
+              <a href="#" style="color: #fff; text-decoration: none">Contact Us</a>
+              <a href="#" style="color: #fff; text-decoration: none">Sitemap</a>
+              <a href="#" style="color: #fff; text-decoration: none">Careers</a>
+            </div>
+          </div>
+          <div>
+            <div style="color: {{ orange }}; font-size: 14px; font-weight: 700; letter-spacing: .05em; margin-bottom: 14px">Company</div>
+            <div style="display: flex; flex-direction: column; gap: 8px; font-size: 13.5px">
+              <a href="#" style="color: #fff; text-decoration: none">Awards &amp; Accolades</a>
+              <a href="#" style="color: #fff; text-decoration: none">Credentials &amp; Partners</a>
+              <a href="#" style="color: #fff; text-decoration: none">Become a Franchise Owner</a>
+              <a href="#" style="color: #fff; text-decoration: none">Privacy Policy</a>
+            </div>
+          </div>
+        </div>
+        <div style="max-width: 1000px; margin: 32px auto 0; border-top: 1px solid rgba(255,255,255,.25); padding-top: 18px; text-align: center; color: #fff; font-size: 12.5px; opacity: .8">©2026 All Rights Reserved.</div>
+      </div>
+      </div>
+    </div>
+
+    <div data-screen-label="P2-M" style="margin-bottom: 64px">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 12px">
+        <span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #fff; background: #00254A; padding: 4px 8px; border-radius: 2px">P2-M</span>
+        <span style="font-size: 14px; font-weight: 700; color: #00254A">Heart health testing — mobile</span>
+        <span style="font-size: 13px; color: #005A96">Same order at 390px; hero uses the mobile band pattern.</span>
+      </div>
+      <div style="width: 390px; max-width: 100%; border: 1px solid #C0BDBA; background: #fff; overflow: hidden">
+      <div style="background: #005A96; padding: 16px 18px; display: flex; align-items: center; justify-content: space-between; gap: 14px">
+        <img src="./uploads/apl-20-years-white.png" alt="ARCpoint Labs" style="height: 62px; width: auto">
+        <span style="display: flex; flex-direction: column; gap: 5px">
+          <span style="width: 26px; height: 2px; background: #fff"></span>
+          <span style="width: 26px; height: 2px; background: #fff"></span>
+          <span style="width: 26px; height: 2px; background: #fff"></span>
+        </span>
+      </div>
+      <div>
+        <div style="height: 210px; border-bottom: 4px solid #00254A; overflow: hidden"><img src="./uploads/Updated-Heart-Heath.jpg" alt="Family outdoors" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+        <div style="background: #00254A; padding: 26px 22px 30px">
+          <h1 style="color: #fff; font-size: 28px; line-height: 1.18; font-weight: 700; margin: 0 0 14px">Heart Health Testing with ARCpoint Labs</h1>
+          <p style="color: #fff; font-size: 15px; line-height: 1.65; margin: 0 0 22px; opacity: .9">At ARCpoint Labs, we’re dedicated to safeguarding your heart health. Our comprehensive heart health screening provides valuable information that empowers you to lead a heart-healthy life.</p>
+          <a href="#" style="display: block; text-align: center; text-decoration: none; border: 2px solid transparent; background: {{ orange }}; color: #fff; font-size: 14px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 15px 18px; border-radius: 3px">View Popular Health Tests</a>
+          <p style="color: #fff; font-size: 13px; font-style: italic; margin: 16px 0 0; opacity: .8">HSA &amp; FSA Accepted</p>
+        </div>
+      </div>
+
+      <div style="background: #fff; padding: 40px 22px">
+        <h3 style="font-size: 26px; font-weight: 700; color: #005A96; margin: 0 0 26px; text-align: center; text-transform: uppercase">Popular Tests</h3>
+        <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px">
+          <div style="border: 1px solid #C0BDBA; padding: 20px 12px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#005A96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-9.2A3.9 3.9 0 0 1 12 8a3.9 3.9 0 0 1 7 2.8C19 15.6 12 20 12 20Z"></path></svg>
+            <span style="font-size: 14px; font-weight: 700; color: #005A96; line-height: 1.35">Heart Health Comprehensive</span>
+            <span style="font-size: 14px; font-weight: 700; color: #00254A">Call for pricing</span>
+          </div>
+          <div style="border: 1px solid #C0BDBA; padding: 20px 12px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#005A96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"></path><path d="M10 3v10.5a2.8 2.8 0 0 0 4 2.5 2.8 2.8 0 0 0 0-5"></path><path d="M14 3v9"></path></svg>
+            <span style="font-size: 14px; font-weight: 700; color: #005A96; line-height: 1.35">T3 Free Test</span>
+            <span style="font-size: 14px; font-weight: 700; color: #00254A">$25.00</span>
+          </div>
+          <div style="border: 1px solid #C0BDBA; padding: 20px 12px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#005A96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"></path><path d="M10 3v10.5a2.8 2.8 0 0 0 4 2.5 2.8 2.8 0 0 0 0-5"></path><path d="M14 3v9"></path></svg>
+            <span style="font-size: 14px; font-weight: 700; color: #005A96; line-height: 1.35">Thyroid Stimulating Hormone (TSH) Test</span>
+            <span style="font-size: 14px; font-weight: 700; color: #00254A">$49.00</span>
+          </div>
+          <div style="border: 1px solid #C0BDBA; padding: 20px 12px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#005A96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"></path><path d="M10 3v10.5a2.8 2.8 0 0 0 4 2.5 2.8 2.8 0 0 0 0-5"></path><path d="M14 3v9"></path></svg>
+            <span style="font-size: 14px; font-weight: 700; color: #005A96; line-height: 1.35">T4 Free Test</span>
+            <span style="font-size: 14px; font-weight: 700; color: #00254A">$25.00</span>
+          </div>
+          <div style="border: 1px solid #C0BDBA; padding: 20px 12px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#005A96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-9.2A3.9 3.9 0 0 1 12 8a3.9 3.9 0 0 1 7 2.8C19 15.6 12 20 12 20Z"></path></svg>
+            <span style="font-size: 14px; font-weight: 700; color: #005A96; line-height: 1.35">C-Reactive Protein (CRP), Inflammation</span>
+            <span style="font-size: 14px; font-weight: 700; color: #00254A">$39.00</span>
+          </div>
+          <div style="border: 1px solid #C0BDBA; padding: 20px 12px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#005A96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-9.2A3.9 3.9 0 0 1 12 8a3.9 3.9 0 0 1 7 2.8C19 15.6 12 20 12 20Z"></path></svg>
+            <span style="font-size: 14px; font-weight: 700; color: #005A96; line-height: 1.35">Cholesterol (Lipid) Panel</span>
+            <span style="font-size: 14px; font-weight: 700; color: #00254A">$23.00</span>
+          </div>
+          <div style="border: 1px solid #C0BDBA; padding: 20px 12px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; grid-column: span 2">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#005A96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-9.2A3.9 3.9 0 0 1 12 8a3.9 3.9 0 0 1 7 2.8C19 15.6 12 20 12 20Z"></path></svg>
+            <span style="font-size: 14px; font-weight: 700; color: #005A96; line-height: 1.35">Heart Health Basic</span>
+            <span style="font-size: 14px; font-weight: 700; color: #00254A">$200.00</span>
+          </div>
+        </div>
+        <a href="#" style="display: block; text-align: center; margin-top: 24px; text-decoration: none; border: 2px solid transparent; background: {{ orange }}; color: #fff; font-size: 14px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 15px 18px; border-radius: 3px">View More Health Tests</a>
+      </div>
+
+      <div style="background: #00254A; padding: 40px 22px">
+        <h3 style="color: #fff; font-size: 24px; line-height: 1.25; font-weight: 700; margin: 0 0 24px; text-align: center">Symptoms of Heart Problems</h3>
+        <div style="display: flex; flex-direction: column; gap: 14px">
+          <div style="display: flex; gap: 12px; align-items: flex-start; border-bottom: 1px solid rgba(255,255,255,.18); padding-bottom: 14px">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg>
+            <span style="color: #fff; font-size: 15.5px; line-height: 1.5">Fatigue, shortness of breath, or chest pain</span>
+          </div>
+          <div style="display: flex; gap: 12px; align-items: flex-start; border-bottom: 1px solid rgba(255,255,255,.18); padding-bottom: 14px">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg>
+            <span style="color: #fff; font-size: 15.5px; line-height: 1.5">Irregular heartbeat or palpitations</span>
+          </div>
+          <div style="display: flex; gap: 12px; align-items: flex-start; border-bottom: 1px solid rgba(255,255,255,.18); padding-bottom: 14px">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg>
+            <span style="color: #fff; font-size: 15.5px; line-height: 1.5">High blood pressure or cholesterol</span>
+          </div>
+          <div style="display: flex; gap: 12px; align-items: flex-start; border-bottom: 1px solid rgba(255,255,255,.18); padding-bottom: 14px">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg>
+            <span style="color: #fff; font-size: 15.5px; line-height: 1.5">Family history of heart disease</span>
+          </div>
+          <div style="display: flex; gap: 12px; align-items: flex-start; border-bottom: 1px solid rgba(255,255,255,.18); padding-bottom: 14px">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg>
+            <span style="color: #fff; font-size: 15.5px; line-height: 1.5">Unexplained dizziness or fainting</span>
+          </div>
+          <div style="display: flex; gap: 12px; align-items: flex-start; border-bottom: 1px solid rgba(255,255,255,.18); padding-bottom: 14px">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5"></path></svg>
+            <span style="color: #fff; font-size: 15.5px; line-height: 1.5">Swelling in the legs, ankles, or abdomen</span>
+          </div>
+        </div>
+        <p style="color: #fff; font-size: 16px; font-weight: 700; text-align: center; margin: 26px 0 0">Don’t ignore the signs and symptoms. Take action today to ensure a healthier tomorrow.</p>
+      </div>
+
+      <div style="background: #00254A; padding: 40px 22px; border-top: 1px solid rgba(255,255,255,.18)">
+        <h3 style="color: #fff; font-size: 26px; font-weight: 700; margin: 0 0 30px; text-align: center">How It Works</h3>
+        <div style="display: flex; flex-direction: column; gap: 28px">
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center">
+            <img src="./uploads/SearchTests.png" alt="Step 1" style="width: 130px; height: 165px; object-fit: contain; display: block">
+            <p style="color: #fff; font-size: 14.5px; line-height: 1.5; margin: 0">Search for tests and schedule an appointment</p>
+          </div>
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center">
+            <img src="./uploads/Qualified-Staff-2025.png" alt="Step 2" style="width: 130px; height: 165px; object-fit: contain; display: block">
+            <p style="color: #fff; font-size: 14.5px; line-height: 1.5; margin: 0">Our qualified staff will collect your test sample</p>
+          </div>
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center">
+            <img src="./uploads/ResultsImage.png" alt="Step 3" style="width: 130px; height: 165px; object-fit: contain; display: block">
+            <p style="color: #fff; font-size: 14.5px; line-height: 1.5; margin: 0">Receive your results quickly and securely</p>
+          </div>
+        </div>
+      </div>
+
+      <div style="background: #fff; padding: 40px 22px">
+        <div style="height: 200px; overflow: hidden; margin-bottom: 24px"><img src="./uploads/GroupSmiling_800x450.jpg" alt="Group smiling" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+        <h2 style="font-size: 24px; line-height: 1.2; font-weight: 700; color: #005A96; text-transform: uppercase; margin: 0 0 18px">Benefits of Heart Health Screening</h2>
+        <ul style="font-size: 15.5px; line-height: 1.65; margin: 0 0 22px; padding-left: 20px; display: flex; flex-direction: column; gap: 10px">
+          <li><strong>Early Detection:</strong> Identify heart issues with ARCpoint Labs before they become severe.</li>
+          <li><strong>Peace of Mind:</strong> Reassurance that your heart is healthy.</li>
+          <li><strong>Proactive Approach:</strong> Take control of your health and make positive changes.</li>
+          <li><strong>Trusted Experts:</strong> Work with experienced professionals who care about your well-being.</li>
+        </ul>
+        <a href="#" style="display: block; text-align: center; text-decoration: none; border: 2px solid transparent; background: {{ orange }}; color: #fff; font-size: 14px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 15px 18px; border-radius: 3px">View More Health Tests</a>
+        <p style="font-size: 13px; font-style: italic; margin: 14px 0 0; color: #00254A; text-align: center">HSA &amp; FSA Accepted</p>
+      </div>
+
+      <div style="background: #00254A; padding: 36px 22px">
+        <div style="height: 190px; overflow: hidden; margin-bottom: 24px"><img src="./uploads/FamilyHiking_800x450.jpg" alt="Family hiking" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+        <h3 style="color: #fff; font-size: 24px; line-height: 1.2; font-weight: 700; margin: 0 0 12px">Start your journey to a healthier heart!</h3>
+        <p style="color: #fff; font-size: 15px; line-height: 1.6; margin: 0 0 22px; opacity: .9">Take the first step toward a heart-healthy future by scheduling your screening with ARCpoint Labs today.</p>
+        <a href="#" style="display: block; text-align: center; text-decoration: none; border: 2px solid transparent; background: {{ orange }}; color: #fff; font-size: 14px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 15px 18px; border-radius: 3px">View More Health Tests</a>
+        <p style="color: #fff; font-size: 13px; font-style: italic; margin: 14px 0 0; opacity: .8; text-align: center">HSA &amp; FSA Accepted</p>
+      </div>
+
+      <div style="background: #00254A; padding: 34px 22px; border-top: 1px solid rgba(255,255,255,.25)">
+        <div style="color: #fff; font-size: 13.5px; line-height: 1.8; opacity: .95; margin-bottom: 20px">(864) 271-3210<br><span style="font-style: italic">101 N Main St Ste 789 Greenville, SC 29690</span></div>
+        <div style="display: flex; flex-direction: column; gap: 22px">
+          <div>
+            <div style="color: {{ orange }}; font-size: 13.5px; font-weight: 700; letter-spacing: .05em; margin-bottom: 10px">Quick Links</div>
+            <div style="display: flex; flex-direction: column; gap: 7px; font-size: 13.5px">
+              <a href="#" style="color: #fff; text-decoration: none">About Us</a>
+              <a href="#" style="color: #fff; text-decoration: none">View Blog</a>
+              <a href="#" style="color: #fff; text-decoration: none">Frequently Asked Questions</a>
+              <a href="#" style="color: #fff; text-decoration: none">Contact Us</a>
+            </div>
+          </div>
+          <div>
+            <div style="color: {{ orange }}; font-size: 13.5px; font-weight: 700; letter-spacing: .05em; margin-bottom: 10px">Company</div>
+            <div style="display: flex; flex-direction: column; gap: 7px; font-size: 13.5px">
+              <a href="#" style="color: #fff; text-decoration: none">Awards &amp; Accolades</a>
+              <a href="#" style="color: #fff; text-decoration: none">Credentials &amp; Partners</a>
+              <a href="#" style="color: #fff; text-decoration: none">Privacy Policy</a>
+            </div>
+          </div>
+        </div>
+        <div style="border-top: 1px solid rgba(255,255,255,.25); margin-top: 24px; padding-top: 16px; text-align: center; color: #fff; font-size: 12px; opacity: .8">©2026 All Rights Reserved.</div>
+      </div>
+      </div>
+    </div>
+
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;orangeHex&quot;:{&quot;editor&quot;:&quot;color&quot;,&quot;default&quot;:&quot;#F6871F&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;options&quot;:[&quot;#F6871F&quot;,&quot;#E4761A&quot;,&quot;#D2691E&quot;,&quot;#C05A10&quot;],&quot;section&quot;:&quot;Provisional tokens&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    return { orange: this.props.orangeHex ?? '#F6871F' };
+  }
+}
+</script>
+</body>
+</html>
